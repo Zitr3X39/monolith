@@ -1,9 +1,9 @@
 {
  "version": 2,
- "updated_at": "2026-12-03T08:25:41.133880+00:00",
+ "updated_at": "2026-12-04T15:30:14.011950+00:00",
  "meta": {
-  "fresh": 25,
-  "rejected": 9,
+  "fresh": 0,
+  "rejected": 28,
   "ai": 0
  },
  "items": [
@@ -582,42 +582,6 @@
    "content_status": "ready",
    "quality_score": 87,
    "published_at": "2026-11-29T15:55:21.942934+00:00"
-  },
-  {
-   "url": "https://github.com/cursor/plugins",
-   "url_key": "github.com/cursor/plugins",
-   "canonical_url": "https://github.com/cursor/plugins",
-   "title": "cursor/plugins",
-   "title_original": "cursor/plugins",
-   "description": "Cursor plugin specification and official plugins",
-   "image": "https://opengraph.githubassets.com/1/cursor/plugins",
-   "media_kind": "image",
-   "source": "GitHub Trending",
-   "sources": [
-    {
-     "name": "GitHub Trending",
-     "url": "https://github.com/cursor/plugins"
-    }
-   ],
-   "source_count": 1,
-   "type": "github",
-   "category": "other",
-   "topic": "dev-tools",
-   "topic_name": "Инструменты разработки",
-   "domain": "github.com",
-   "score": 232,
-   "source_score": 232,
-   "found_at": "2026-12-03T08:25:41.133880+00:00",
-   "title_ru": "cursor/plugins",
-   "summary_ru": "Спецификация плагина курсора и официальные плагины",
-   "description_ru": "Спецификация плагина курсора и официальные плагины",
-   "translation_status": "generated",
-   "why_it_matters_ru": "",
-   "use_cases_ru": [],
-   "caveats_ru": [],
-   "content_status": "ready",
-   "quality_score": 86,
-   "published_at": "2026-12-03T08:25:41.133880+00:00"
   },
   {
    "url": "https://github.com/openvinotoolkit/openvino",
