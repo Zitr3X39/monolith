@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-06T13:45:03.698Z",
+ "updated_at": "2026-12-06T13:47:05.674Z",
  "items": [
+  {
+   "url": "https://github.com/affaan-m/ECC/tree/main",
+   "url_key": "github.com/affaan-m/ecc/tree/main",
+   "title": "affaan-m/ECC",
+   "description": "Агент использует систему оптимизации производительности. Навыки, инстинкты, память, безопасность и первая исследовательская разработка для Claude Code, Codex, Opencode, Cursor и других программ. · JavaScript",
+   "note": "",
+   "domain": "github.com",
+   "category": "other",
+   "type": "github",
+   "source": "Вручную",
+   "tags": [],
+   "favorite": false,
+   "stars": 317420,
+   "enriched": true,
+   "added_at": "2026-12-06T13:47:02.993Z"
+  },
   {
    "url": "https://github.com/dietrichgebert/ponytail",
    "url_key": "github.com/dietrichgebert/ponytail",
