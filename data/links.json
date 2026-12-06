@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-06T16:01:07+00:00",
+ "updated_at": "2026-12-06T17:44:48.083Z",
  "items": [
+  {
+   "url": "https://gameuidatabase.com/",
+   "url_key": "gameuidatabase.com/",
+   "title": "gameuidatabase.com",
+   "description": "",
+   "note": "",
+   "domain": "gameuidatabase.com",
+   "category": "design",
+   "type": "site",
+   "source": "Вручную",
+   "tags": [],
+   "favorite": false,
+   "stars": 0,
+   "enriched": false,
+   "added_at": "2026-12-06T17:44:26.334Z"
+  },
   {
    "url": "https://vt.tiktok.com/ZSsvpLvQE",
    "url_key": "vt.tiktok.com/zssvplvqe",
