@@ -1,7 +1,39 @@
 {
  "version": 1,
- "updated_at": "2026-12-05T15:59:03+00:00",
+ "updated_at": "2026-12-06T13:43:34.442Z",
  "items": [
+  {
+   "url": "https://github.com/github/spec-kit",
+   "url_key": "github.com/github/spec-kit",
+   "title": "github/spec-kit",
+   "description": "💫 Набор инструментов, который поможет вам начать работу с SDD или любым другим процессом! · Питон",
+   "note": "",
+   "domain": "github.com",
+   "category": "other",
+   "type": "github",
+   "source": "Вручную",
+   "tags": [],
+   "favorite": false,
+   "stars": 154067,
+   "enriched": true,
+   "added_at": "2026-12-06T13:43:28.148Z"
+  },
+  {
+   "url": "https://github.com/elayadesign/ai-design-skills",
+   "url_key": "github.com/elayadesign/ai-design-skills",
+   "title": "elayadesign/ai-design-skills",
+   "description": "· Питон",
+   "note": "",
+   "domain": "github.com",
+   "category": "vibecoding",
+   "type": "github",
+   "source": "Вручную",
+   "tags": [],
+   "favorite": false,
+   "stars": 17323,
+   "enriched": true,
+   "added_at": "2026-12-06T13:43:28.148Z"
+  },
   {
    "url": "https://oss.girl-agent.com/",
    "url_key": "oss.girl-agent.com/",
