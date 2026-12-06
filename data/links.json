@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-06T17:44:48.083Z",
+ "updated_at": "2026-12-06T17:45:24.603Z",
  "items": [
+  {
+   "url": "https://dribbble.com/",
+   "url_key": "dribbble.com/",
+   "title": "dribbble.com",
+   "description": "",
+   "note": "",
+   "domain": "dribbble.com",
+   "category": "design",
+   "type": "site",
+   "source": "Вручную",
+   "tags": [],
+   "favorite": false,
+   "stars": 0,
+   "enriched": false,
+   "added_at": "2026-12-06T17:45:03.371Z"
+  },
   {
    "url": "https://gameuidatabase.com/",
    "url_key": "gameuidatabase.com/",
