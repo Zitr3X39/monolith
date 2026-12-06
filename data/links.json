@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-06T14:15:42.584Z",
+ "updated_at": "2026-12-06T14:20:06.044Z",
  "items": [
+  {
+   "url": "https://vt.tiktok.com/ZSsvpLvQE",
+   "url_key": "vt.tiktok.com/zssvplvqe",
+   "title": "ZSsvpLvQE",
+   "description": "",
+   "note": "",
+   "domain": "vt.tiktok.com",
+   "category": "video",
+   "type": "tiktok",
+   "source": "Вручную",
+   "tags": [],
+   "favorite": false,
+   "stars": 0,
+   "enriched": false,
+   "added_at": "2026-12-06T14:20:04.242Z"
+  },
   {
    "url": "https://github.com/debpalash/voicestudio",
    "url_key": "github.com/debpalash/voicestudio",
