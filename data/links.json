@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-06T13:43:34.442Z",
+ "updated_at": "2026-12-06T13:45:03.698Z",
  "items": [
+  {
+   "url": "https://github.com/dietrichgebert/ponytail",
+   "url_key": "github.com/dietrichgebert/ponytail",
+   "title": "DietrichGebert/ponytail",
+   "description": "Заставит вашего ИИ-агента думать как самый ленивый старший разработчик в комнате. Лучший код — это код, который вы никогда не писали. · JavaScript",
+   "note": "",
+   "domain": "github.com",
+   "category": "other",
+   "type": "github",
+   "source": "Вручную",
+   "tags": [],
+   "favorite": false,
+   "stars": 205708,
+   "enriched": true,
+   "added_at": "2026-12-06T13:45:00.689Z"
+  },
   {
    "url": "https://github.com/github/spec-kit",
    "url_key": "github.com/github/spec-kit",
