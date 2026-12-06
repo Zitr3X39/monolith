@@ -1,9 +1,9 @@
 {
  "version": 2,
- "updated_at": "2026-12-05T15:59:03.255683+00:00",
+ "updated_at": "2026-12-06T16:01:06.192541+00:00",
  "meta": {
-  "fresh": 17,
-  "rejected": 15,
+  "fresh": 19,
+  "rejected": 11,
   "ai": 0
  },
  "items": [
@@ -29,9 +29,9 @@
    "topic": "ai-agents",
    "topic_name": "AI / агенты",
    "domain": "github.com",
-   "score": 787,
-   "source_score": 787,
-   "found_at": "2026-12-05T15:59:03.255683+00:00",
+   "score": 1171,
+   "source_score": 1171,
+   "found_at": "2026-12-06T16:01:06.192541+00:00",
    "title_ru": "Niko1221/Strata",
    "summary_ru": "Большие модели искусственного интеллекта на любом потребительском оборудовании: установка в один клик для Windows/Linux/Mac. Механизм вывода Strata поддерживает все оборудование Intel, AMD, Nvidia и Apple.",
    "description_ru": "Большие модели искусственного интеллекта на любом потребительском оборудовании: установка в один клик для Windows/Linux/Mac. Механизм вывода Strata поддерживает все оборудование Intel, AMD, Nvidia и Apple.",
@@ -41,7 +41,43 @@
    "caveats_ru": [],
    "content_status": "ready",
    "quality_score": 100,
-   "published_at": "2026-12-05T15:59:03.255683+00:00"
+   "published_at": "2026-12-06T16:01:06.192541+00:00"
+  },
+  {
+   "url": "https://github.com/RinDig/icm-architect",
+   "url_key": "github.com/rindig/icm-architect",
+   "canonical_url": "https://github.com/RinDig/icm-architect",
+   "title": "RinDig/icm-architect",
+   "title_original": "RinDig/icm-architect",
+   "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "image": "https://opengraph.githubassets.com/1/RinDig/icm-architect",
+   "media_kind": "image",
+   "source": "GitHub Trending",
+   "sources": [
+    {
+     "name": "GitHub Trending",
+     "url": "https://github.com/RinDig/icm-architect"
+    }
+   ],
+   "source_count": 1,
+   "type": "github",
+   "category": "ai-skills",
+   "topic": "ai-skills",
+   "topic_name": "AI-скиллы",
+   "domain": "github.com",
+   "score": 2810,
+   "source_score": 2810,
+   "found_at": "2026-12-06T16:01:06.192541+00:00",
+   "title_ru": "RinDig/icm-architect",
+   "summary_ru": "Навыки агента: спроектируйте любой процесс, идею или проблему в рабочем пространстве ICM (структура папок как архитектура агента) или реструктурируйте существующую папку в одну.",
+   "description_ru": "Навыки агента: спроектируйте любой процесс, идею или проблему в рабочем пространстве ICM (структура папок как архитектура агента) или реструктурируйте существующую папку в одну.",
+   "translation_status": "generated",
+   "why_it_matters_ru": "",
+   "use_cases_ru": [],
+   "caveats_ru": [],
+   "content_status": "ready",
+   "quality_score": 100,
+   "published_at": "2026-12-06T16:01:06.192541+00:00"
   },
   {
    "url": "https://github.com/thesysdev/openui",
@@ -65,9 +101,9 @@
    "topic": "ux-design",
    "topic_name": "UX / веб-дизайн",
    "domain": "github.com",
-   "score": 969,
-   "source_score": 969,
-   "found_at": "2026-12-05T15:59:03.255683+00:00",
+   "score": 1055,
+   "source_score": 1055,
+   "found_at": "2026-12-06T16:01:06.192541+00:00",
    "title_ru": "thesysdev/openui",
    "summary_ru": "Открытый стандарт генеративного пользовательского интерфейса",
    "description_ru": "Открытый стандарт генеративного пользовательского интерфейса",
@@ -77,7 +113,43 @@
    "caveats_ru": [],
    "content_status": "ready",
    "quality_score": 100,
-   "published_at": "2026-12-05T15:59:03.255683+00:00"
+   "published_at": "2026-12-06T16:01:06.192541+00:00"
+  },
+  {
+   "url": "https://anthropic.com/news/joint-statement-cryptography",
+   "url_key": "anthropic.com/news/joint-statement-cryptography",
+   "canonical_url": "https://anthropic.com/news/joint-statement-cryptography",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "title_original": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+   "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+   "media_kind": "image",
+   "source": "Hacker News",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://anthropic.com/news/joint-statement-cryptography"
+    }
+   ],
+   "source_count": 1,
+   "type": "site",
+   "category": "vibecoding",
+   "topic": "ai-agents",
+   "topic_name": "AI / агенты",
+   "domain": "anthropic.com",
+   "score": 1189,
+   "source_score": 1189,
+   "found_at": "2026-12-06T16:01:06.192541+00:00",
+   "title_ru": "Совместное заявление Anthropic и OpenAI о последних достижениях в области криптографии",
+   "summary_ru": "Anthropic — это компания, занимающаяся безопасностью и исследованиями в области искусственного интеллекта, которая работает над созданием надежных, интерпретируемых и управляемых систем искусственного интеллекта.",
+   "description_ru": "Anthropic — это компания, занимающаяся безопасностью и исследованиями в области искусственного интеллекта, которая работает над созданием надежных, интерпретируемых и управляемых систем искусственного интеллекта.",
+   "translation_status": "generated",
+   "why_it_matters_ru": "",
+   "use_cases_ru": [],
+   "caveats_ru": [],
+   "content_status": "ready",
+   "quality_score": 100,
+   "published_at": "2026-12-06T16:01:06.192541+00:00"
   },
   {
    "url": "https://github.com/elementalsouls/Claude-BugHunter",
@@ -224,6 +296,42 @@
    "published_at": "2026-12-03T08:25:41.133880+00:00"
   },
   {
+   "url": "https://github.com/Infisical/infisical",
+   "url_key": "github.com/infisical/infisical",
+   "canonical_url": "https://github.com/Infisical/infisical",
+   "title": "Infisical/infisical",
+   "title_original": "Infisical/infisical",
+   "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+   "image": "https://opengraph.githubassets.com/1/Infisical/infisical",
+   "media_kind": "image",
+   "source": "GitHub Trending",
+   "sources": [
+    {
+     "name": "GitHub Trending",
+     "url": "https://github.com/Infisical/infisical"
+    }
+   ],
+   "source_count": 1,
+   "type": "github",
+   "category": "vibecoding",
+   "topic": "ai-agents",
+   "topic_name": "AI / агенты",
+   "domain": "github.com",
+   "score": 702,
+   "source_score": 702,
+   "found_at": "2026-12-06T16:01:06.192541+00:00",
+   "title_ru": "Infisical/infisical",
+   "summary_ru": "Infisical — это платформа с открытым исходным кодом для защиты секретов, сертификатов, доступа и агентов искусственного интеллекта.",
+   "description_ru": "Infisical — это платформа с открытым исходным кодом для защиты секретов, сертификатов, доступа и агентов искусственного интеллекта.",
+   "translation_status": "generated",
+   "why_it_matters_ru": "",
+   "use_cases_ru": [],
+   "caveats_ru": [],
+   "content_status": "ready",
+   "quality_score": 98,
+   "published_at": "2026-12-06T16:01:06.192541+00:00"
+  },
+  {
    "url": "https://github.com/VoltAgent/awesome-design-md",
    "url_key": "github.com/voltagent/awesome-design-md",
    "canonical_url": "https://github.com/VoltAgent/awesome-design-md",
@@ -368,19 +476,19 @@
    "published_at": "2026-12-03T08:25:41.133880+00:00"
   },
   {
-   "url": "https://github.com/Infisical/infisical",
-   "url_key": "github.com/infisical/infisical",
-   "canonical_url": "https://github.com/Infisical/infisical",
-   "title": "Infisical/infisical",
-   "title_original": "Infisical/infisical",
-   "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-   "image": "https://opengraph.githubassets.com/1/Infisical/infisical",
+   "url": "https://github.com/unslothai/unsloth",
+   "url_key": "github.com/unslothai/unsloth",
+   "canonical_url": "https://github.com/unslothai/unsloth",
+   "title": "unslothai/unsloth",
+   "title_original": "unslothai/unsloth",
+   "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+   "image": "https://opengraph.githubassets.com/1/unslothai/unsloth",
    "media_kind": "image",
    "source": "GitHub Trending",
    "sources": [
     {
      "name": "GitHub Trending",
-     "url": "https://github.com/Infisical/infisical"
+     "url": "https://github.com/unslothai/unsloth"
     }
    ],
    "source_count": 1,
@@ -389,19 +497,19 @@
    "topic": "ai-agents",
    "topic_name": "AI / агенты",
    "domain": "github.com",
-   "score": 513,
-   "source_score": 513,
-   "found_at": "2026-12-05T15:59:03.255683+00:00",
-   "title_ru": "Infisical/infisical",
-   "summary_ru": "Infisical — это платформа с открытым исходным кодом для защиты секретов, сертификатов, доступа и агентов искусственного интеллекта.",
-   "description_ru": "Infisical — это платформа с открытым исходным кодом для защиты секретов, сертификатов, доступа и агентов искусственного интеллекта.",
+   "score": 476,
+   "source_score": 476,
+   "found_at": "2026-12-06T16:01:06.192541+00:00",
+   "title_ru": "unslothai/unsloth",
+   "summary_ru": "Локальный пользовательский интерфейс для запуска и обучения LLM и моделей распространения. Поддерживает GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX и другие.",
+   "description_ru": "Локальный пользовательский интерфейс для запуска и обучения LLM и моделей распространения. Поддерживает GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX и другие.",
    "translation_status": "generated",
    "why_it_matters_ru": "",
    "use_cases_ru": [],
    "caveats_ru": [],
    "content_status": "ready",
-   "quality_score": 93,
-   "published_at": "2026-12-05T15:59:03.255683+00:00"
+   "quality_score": 92,
+   "published_at": "2026-12-06T16:01:06.192541+00:00"
   },
   {
    "url": "https://github.com/toeverything/AFFiNE",
@@ -438,6 +546,42 @@
    "content_status": "ready",
    "quality_score": 92,
    "published_at": "2026-12-03T08:25:41.133880+00:00"
+  },
+  {
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "url_key": "github.com/chromedevtools/chrome-devtools-mcp",
+   "canonical_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "title": "ChromeDevTools/chrome-devtools-mcp",
+   "title_original": "ChromeDevTools/chrome-devtools-mcp",
+   "description": "Chrome DevTools for coding agents",
+   "image": "https://opengraph.githubassets.com/1/ChromeDevTools/chrome-devtools-mcp",
+   "media_kind": "image",
+   "source": "GitHub Trending",
+   "sources": [
+    {
+     "name": "GitHub Trending",
+     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+    }
+   ],
+   "source_count": 1,
+   "type": "github",
+   "category": "vibecoding",
+   "topic": "ai-agents",
+   "topic_name": "AI / агенты",
+   "domain": "github.com",
+   "score": 405,
+   "source_score": 405,
+   "found_at": "2026-12-06T16:01:06.192541+00:00",
+   "title_ru": "ChromeDevTools/chrome-devtools-mcp",
+   "summary_ru": "Chrome DevTools для агентов кодирования",
+   "description_ru": "Chrome DevTools для агентов кодирования",
+   "translation_status": "generated",
+   "why_it_matters_ru": "",
+   "use_cases_ru": [],
+   "caveats_ru": [],
+   "content_status": "ready",
+   "quality_score": 90,
+   "published_at": "2026-12-06T16:01:06.192541+00:00"
   },
   {
    "url": "https://an.dywa.ng/ecc.html",
@@ -548,19 +692,55 @@
    "published_at": "2026-12-03T08:25:41.133880+00:00"
   },
   {
-   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-   "url_key": "github.com/chromedevtools/chrome-devtools-mcp",
-   "canonical_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-   "title": "ChromeDevTools/chrome-devtools-mcp",
-   "title_original": "ChromeDevTools/chrome-devtools-mcp",
-   "description": "Chrome DevTools for coding agents",
-   "image": "https://opengraph.githubassets.com/1/ChromeDevTools/chrome-devtools-mcp",
+   "url": "https://github.com/ArnasDon/wacrm",
+   "url_key": "github.com/arnasdon/wacrm",
+   "canonical_url": "https://github.com/ArnasDon/wacrm",
+   "title": "ArnasDon/wacrm",
+   "title_original": "ArnasDon/wacrm",
+   "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+   "image": "https://opengraph.githubassets.com/1/ArnasDon/wacrm",
    "media_kind": "image",
    "source": "GitHub Trending",
    "sources": [
     {
      "name": "GitHub Trending",
-     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+     "url": "https://github.com/ArnasDon/wacrm"
+    }
+   ],
+   "source_count": 1,
+   "type": "github",
+   "category": "automation",
+   "topic": "automation",
+   "topic_name": "Автоматизация",
+   "domain": "github.com",
+   "score": 357,
+   "source_score": 357,
+   "found_at": "2026-12-06T16:01:06.192541+00:00",
+   "title_ru": "ArnasDon/wacrm",
+   "summary_ru": "Самостоятельно размещаемый шаблон CRM для WhatsApp — общий почтовый ящик, контакты, каналы продаж, трансляции и автоматизация без кода. Разветвите его, заклеймите, примите его.",
+   "description_ru": "Самостоятельно размещаемый шаблон CRM для WhatsApp — общий почтовый ящик, контакты, каналы продаж, трансляции и автоматизация без кода. Разветвите его, заклеймите, примите его.",
+   "translation_status": "generated",
+   "why_it_matters_ru": "",
+   "use_cases_ru": [],
+   "caveats_ru": [],
+   "content_status": "ready",
+   "quality_score": 89,
+   "published_at": "2026-12-06T16:01:06.192541+00:00"
+  },
+  {
+   "url": "https://github.com/jundot/omlx",
+   "url_key": "github.com/jundot/omlx",
+   "canonical_url": "https://github.com/jundot/omlx",
+   "title": "jundot/omlx",
+   "title_original": "jundot/omlx",
+   "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+   "image": "https://opengraph.githubassets.com/1/jundot/omlx",
+   "media_kind": "image",
+   "source": "GitHub Trending",
+   "sources": [
+    {
+     "name": "GitHub Trending",
+     "url": "https://github.com/jundot/omlx"
     }
    ],
    "source_count": 1,
@@ -569,91 +749,55 @@
    "topic": "ai-agents",
    "topic_name": "AI / агенты",
    "domain": "github.com",
-   "score": 346,
-   "source_score": 346,
-   "found_at": "2026-12-05T15:59:03.255683+00:00",
-   "title_ru": "ChromeDevTools/chrome-devtools-mcp",
-   "summary_ru": "Chrome DevTools для агентов кодирования",
-   "description_ru": "Chrome DevTools для агентов кодирования",
-   "translation_status": "generated",
-   "why_it_matters_ru": "",
-   "use_cases_ru": [],
-   "caveats_ru": [],
-   "content_status": "ready",
-   "quality_score": 89,
-   "published_at": "2026-12-05T15:59:03.255683+00:00"
-  },
-  {
-   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-   "url_key": "github.com/google-antigravity/antigravity-cli/issues/1890",
-   "canonical_url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-   "title_original": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-   "description": "Antigravity CLI Version 1.5.17 (regressed vs 1.5.16) Environment Context OS: Linux x86_64 (Fedora 45) Shell: bash Terminal Emulator: not applicable (reproduced via headless agy acp stdio client) Ru...",
-   "image": "https://opengraph.githubassets.com/6b27c46343119dce2fc0638a95331ef8461e711393fb897109ca66f7c01c4a57/google-antigravity/antigravity-cli/issues/1890",
-   "media_kind": "image",
-   "source": "Hacker News",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890"
-    }
-   ],
-   "source_count": 1,
-   "type": "github",
-   "category": "vibecoding",
-   "topic": "ai-agents",
-   "topic_name": "AI / агенты",
-   "domain": "github.com",
-   "score": 347,
-   "source_score": 347,
-   "found_at": "2026-11-29T15:55:21.942934+00:00",
-   "title_ru": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-   "summary_ru": "Antigravity CLI Версия 1.5.17 (регрессивная версия по сравнению с 1.5.16) Контекст среды ОС: Linux x86_64 (Fedora 45) Оболочка: bash Эмулятор терминала: неприменимо (воспроизводится через безголовый клиент agy acp stdio) Ru...",
-   "description_ru": "Antigravity CLI Версия 1.5.17 (регрессивная версия по сравнению с 1.5.16) Контекст среды ОС: Linux x86_64 (Fedora 45) Оболочка: bash Эмулятор терминала: неприменимо (воспроизводится через безголовый клиент agy acp stdio) Ru...",
-   "translation_status": "generated",
-   "why_it_matters_ru": "",
-   "use_cases_ru": [],
-   "caveats_ru": [],
-   "content_status": "ready",
-   "quality_score": 89,
-   "published_at": "2026-11-29T15:55:21.942934+00:00"
-  },
-  {
-   "url": "https://github.com/bitcoin/bitcoin",
-   "url_key": "github.com/bitcoin/bitcoin",
-   "canonical_url": "https://github.com/bitcoin/bitcoin",
-   "title": "bitcoin/bitcoin",
-   "title_original": "bitcoin/bitcoin",
-   "description": "Bitcoin Core integration/staging tree",
-   "image": "https://opengraph.githubassets.com/1/bitcoin/bitcoin",
-   "media_kind": "image",
-   "source": "GitHub Trending",
-   "sources": [
-    {
-     "name": "GitHub Trending",
-     "url": "https://github.com/bitcoin/bitcoin"
-    }
-   ],
-   "source_count": 1,
-   "type": "github",
-   "category": "finance",
-   "topic": "dev-tools",
-   "topic_name": "Инструменты разработки",
-   "domain": "github.com",
-   "score": 309,
-   "source_score": 309,
-   "found_at": "2026-12-05T15:59:03.255683+00:00",
-   "title_ru": "bitcoin/bitcoin",
-   "summary_ru": "Дерево интеграции/промежуточного хранения Bitcoin Core",
-   "description_ru": "Дерево интеграции/промежуточного хранения Bitcoin Core",
+   "score": 307,
+   "source_score": 307,
+   "found_at": "2026-12-06T16:01:06.192541+00:00",
+   "title_ru": "jundot/omlx",
+   "summary_ru": "Сервер вывода LLM с непрерывной пакетной обработкой и SSD-кэшированием для Apple Silicon — управление из строки меню macOS",
+   "description_ru": "Сервер вывода LLM с непрерывной пакетной обработкой и SSD-кэшированием для Apple Silicon — управление из строки меню macOS",
    "translation_status": "generated",
    "why_it_matters_ru": "",
    "use_cases_ru": [],
    "caveats_ru": [],
    "content_status": "ready",
    "quality_score": 88,
-   "published_at": "2026-12-05T15:59:03.255683+00:00"
+   "published_at": "2026-12-06T16:01:06.192541+00:00"
+  },
+  {
+   "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+   "url_key": "github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+   "canonical_url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+   "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+   "title_original": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+   "description": "signatures based on draft-ietf-sshm-composite-sigs-01 as \"ssh-mldsa87-p384\" with the corresponding \"ssh-mldsa87-p384-cert\" certificate type Not yet enabled by default. ok mark...",
+   "image": "https://opengraph.githubassets.com/86c7547bd948f2cb48bb98652a42f0a022d83b914a3492fc361060a1d9d50c54/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+   "media_kind": "image",
+   "source": "Hacker News",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
+    }
+   ],
+   "source_count": 1,
+   "type": "github",
+   "category": "other",
+   "topic": "dev-tools",
+   "topic_name": "Инструменты разработки",
+   "domain": "github.com",
+   "score": 316,
+   "source_score": 316,
+   "found_at": "2026-12-06T16:01:06.192541+00:00",
+   "title_ru": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+   "summary_ru": "подписи на основе Draft-ietf-sshm-composite-sigs-01 как «ssh-mldsa87-p384» с соответствующим типом сертификата «ssh-mldsa87-p384-cert». По умолчанию еще не включено. ок, марк...",
+   "description_ru": "подписи на основе Draft-ietf-sshm-composite-sigs-01 как «ssh-mldsa87-p384» с соответствующим типом сертификата «ssh-mldsa87-p384-cert». По умолчанию еще не включено. ок, марк...",
+   "translation_status": "generated",
+   "why_it_matters_ru": "",
+   "use_cases_ru": [],
+   "caveats_ru": [],
+   "content_status": "ready",
+   "quality_score": 88,
+   "published_at": "2026-12-06T16:01:06.192541+00:00"
   },
   {
    "url": "https://github.com/Tracer-Cloud/opensre",
@@ -690,6 +834,42 @@
    "content_status": "ready",
    "quality_score": 88,
    "published_at": "2026-12-03T08:25:41.133880+00:00"
+  },
+  {
+   "url": "https://github.com/bitcoin/bitcoin",
+   "url_key": "github.com/bitcoin/bitcoin",
+   "canonical_url": "https://github.com/bitcoin/bitcoin",
+   "title": "bitcoin/bitcoin",
+   "title_original": "bitcoin/bitcoin",
+   "description": "Bitcoin Core integration/staging tree",
+   "image": "https://opengraph.githubassets.com/1/bitcoin/bitcoin",
+   "media_kind": "image",
+   "source": "GitHub Trending",
+   "sources": [
+    {
+     "name": "GitHub Trending",
+     "url": "https://github.com/bitcoin/bitcoin"
+    }
+   ],
+   "source_count": 1,
+   "type": "github",
+   "category": "finance",
+   "topic": "dev-tools",
+   "topic_name": "Инструменты разработки",
+   "domain": "github.com",
+   "score": 276,
+   "source_score": 276,
+   "found_at": "2026-12-06T16:01:06.192541+00:00",
+   "title_ru": "bitcoin/bitcoin",
+   "summary_ru": "Дерево интеграции/промежуточного хранения Bitcoin Core",
+   "description_ru": "Дерево интеграции/промежуточного хранения Bitcoin Core",
+   "translation_status": "generated",
+   "why_it_matters_ru": "",
+   "use_cases_ru": [],
+   "caveats_ru": [],
+   "content_status": "ready",
+   "quality_score": 87,
+   "published_at": "2026-12-06T16:01:06.192541+00:00"
   },
   {
    "url": "https://github.com/cursor/plugins",
@@ -764,42 +944,6 @@
    "published_at": "2026-12-03T08:25:41.133880+00:00"
   },
   {
-   "url": "https://twitter.com/complex_maths/status/2126864616538165581",
-   "url_key": "twitter.com/complex_maths/status/2126864616538165581",
-   "canonical_url": "https://twitter.com/complex_maths/status/2126864616538165581",
-   "title": "Google account banned due to Gemini usage",
-   "title_original": "Google account banned due to Gemini usage",
-   "description": "I’ve been a Gmail user for close to twenty years, and a Google user almost since its inception. This shit absolutely terrifies me about using Gemini and the Family Sharing aspects of the plan(s). Getting that banned would be a cataclysmic event to my daily life, my ability to earn an income, pay my…",
-   "image": "https://pbs.twimg.com/profile_images/1892532525815431168/fjddQPf__400x400.jpg",
-   "media_kind": "image",
-   "source": "Hacker News",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://twitter.com/complex_maths/status/2126864616538165581"
-    }
-   ],
-   "source_count": 1,
-   "type": "twitter",
-   "category": "other",
-   "topic": "ai-agents",
-   "topic_name": "AI / агенты",
-   "domain": "twitter.com",
-   "score": 264,
-   "source_score": 264,
-   "found_at": "2026-11-29T15:55:21.942934+00:00",
-   "title_ru": "Аккаунт Google заблокирован из-за использования Gemini",
-   "summary_ru": "Я пользуюсь Gmail уже почти двадцать лет, а пользователем Google почти с момента его создания. Меня совершенно пугает эта чушь по поводу использования Близнецов и аспектов плана(ов) Семейного доступа. Получение этого запрета было бы катастрофическим событием для моей повседневной жизни, моей способности получать доход, платить…",
-   "description_ru": "Я пользуюсь Gmail уже почти двадцать лет, а пользователем Google почти с момента его создания. Меня совершенно пугает эта чушь по поводу использования Близнецов и аспектов плана(ов) Семейного доступа. Получение этого запрета было бы катастр",
-   "translation_status": "generated",
-   "why_it_matters_ru": "",
-   "use_cases_ru": [],
-   "caveats_ru": [],
-   "content_status": "ready",
-   "quality_score": 87,
-   "published_at": "2026-11-29T15:55:21.942934+00:00"
-  },
-  {
    "url": "https://bspicesim.com/",
    "url_key": "bspicesim.com/",
    "canonical_url": "https://bspicesim.com/",
@@ -836,19 +980,19 @@
    "published_at": "2026-12-05T15:59:03.255683+00:00"
   },
   {
-   "url": "https://github.com/unslothai/unsloth",
-   "url_key": "github.com/unslothai/unsloth",
-   "canonical_url": "https://github.com/unslothai/unsloth",
-   "title": "unslothai/unsloth",
-   "title_original": "unslothai/unsloth",
-   "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-   "image": "https://opengraph.githubassets.com/1/unslothai/unsloth",
+   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "url_key": "gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "canonical_url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "title": "LLM UI Smells and How to Avoid Them",
+   "title_original": "LLM UI Smells and How to Avoid Them",
+   "description": "LLM UI Smells. GitHub Gist: instantly share code, notes, and snippets.",
+   "image": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
    "media_kind": "image",
-   "source": "GitHub Trending",
+   "source": "Hacker News",
    "sources": [
     {
-     "name": "GitHub Trending",
-     "url": "https://github.com/unslothai/unsloth"
+     "name": "Hacker News",
+     "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
     }
    ],
    "source_count": 1,
@@ -856,56 +1000,20 @@
    "category": "vibecoding",
    "topic": "ai-agents",
    "topic_name": "AI / агенты",
-   "domain": "github.com",
-   "score": 175,
-   "source_score": 175,
-   "found_at": "2026-12-05T15:59:03.255683+00:00",
-   "title_ru": "unslothai/unsloth",
-   "summary_ru": "Локальный пользовательский интерфейс для запуска и обучения LLM и моделей распространения. Поддерживает GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX и другие.",
-   "description_ru": "Локальный пользовательский интерфейс для запуска и обучения LLM и моделей распространения. Поддерживает GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX и другие.",
+   "domain": "gist.github.com",
+   "score": 173,
+   "source_score": 173,
+   "found_at": "2026-12-06T16:01:06.192541+00:00",
+   "title_ru": "LLM UI Smells and How to Avoid Them",
+   "summary_ru": "LLM UI пахнет. GitHub Gist: мгновенно делитесь кодом, заметками и фрагментами.",
+   "description_ru": "LLM UI пахнет. GitHub Gist: мгновенно делитесь кодом, заметками и фрагментами.",
    "translation_status": "generated",
    "why_it_matters_ru": "",
    "use_cases_ru": [],
    "caveats_ru": [],
    "content_status": "ready",
    "quality_score": 84,
-   "published_at": "2026-12-05T15:59:03.255683+00:00"
-  },
-  {
-   "url": "https://github.com/ArnasDon/wacrm",
-   "url_key": "github.com/arnasdon/wacrm",
-   "canonical_url": "https://github.com/ArnasDon/wacrm",
-   "title": "ArnasDon/wacrm",
-   "title_original": "ArnasDon/wacrm",
-   "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
-   "image": "https://opengraph.githubassets.com/1/ArnasDon/wacrm",
-   "media_kind": "image",
-   "source": "GitHub Trending",
-   "sources": [
-    {
-     "name": "GitHub Trending",
-     "url": "https://github.com/ArnasDon/wacrm"
-    }
-   ],
-   "source_count": 1,
-   "type": "github",
-   "category": "automation",
-   "topic": "automation",
-   "topic_name": "Автоматизация",
-   "domain": "github.com",
-   "score": 156,
-   "source_score": 156,
-   "found_at": "2026-12-05T15:59:03.255683+00:00",
-   "title_ru": "ArnasDon/wacrm",
-   "summary_ru": "Самостоятельно размещаемый шаблон CRM для WhatsApp — общий почтовый ящик, контакты, каналы продаж, трансляции и автоматизация без кода. Разветвите его, заклеймите, примите его.",
-   "description_ru": "Самостоятельно размещаемый шаблон CRM для WhatsApp — общий почтовый ящик, контакты, каналы продаж, трансляции и автоматизация без кода. Разветвите его, заклеймите, примите его.",
-   "translation_status": "generated",
-   "why_it_matters_ru": "",
-   "use_cases_ru": [],
-   "caveats_ru": [],
-   "content_status": "ready",
-   "quality_score": 84,
-   "published_at": "2026-12-05T15:59:03.255683+00:00"
+   "published_at": "2026-12-06T16:01:06.192541+00:00"
   },
   {
    "url": "https://github.com/openvinotoolkit/openvino",
@@ -980,19 +1088,19 @@
    "published_at": "2026-12-03T08:25:41.133880+00:00"
   },
   {
-   "url": "https://github.com/jundot/omlx",
-   "url_key": "github.com/jundot/omlx",
-   "canonical_url": "https://github.com/jundot/omlx",
-   "title": "jundot/omlx",
-   "title_original": "jundot/omlx",
-   "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-   "image": "https://opengraph.githubassets.com/1/jundot/omlx",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "url_key": "github.com/bittersecurity/decepticon",
+   "canonical_url": "https://github.com/BitterSecurity/Decepticon",
+   "title": "BitterSecurity/Decepticon",
+   "title_original": "BitterSecurity/Decepticon",
+   "description": "Autonomous Hacking Agent for Red Team",
+   "image": "https://opengraph.githubassets.com/1/BitterSecurity/Decepticon",
    "media_kind": "image",
    "source": "GitHub Trending",
    "sources": [
     {
      "name": "GitHub Trending",
-     "url": "https://github.com/jundot/omlx"
+     "url": "https://github.com/BitterSecurity/Decepticon"
     }
    ],
    "source_count": 1,
@@ -1001,19 +1109,19 @@
    "topic": "ai-agents",
    "topic_name": "AI / агенты",
    "domain": "github.com",
-   "score": 75,
-   "source_score": 75,
-   "found_at": "2026-12-05T15:59:03.255683+00:00",
-   "title_ru": "jundot/omlx",
-   "summary_ru": "Сервер вывода LLM с непрерывной пакетной обработкой и SSD-кэшированием для Apple Silicon — управление из строки меню macOS",
-   "description_ru": "Сервер вывода LLM с непрерывной пакетной обработкой и SSD-кэшированием для Apple Silicon — управление из строки меню macOS",
+   "score": 73,
+   "source_score": 73,
+   "found_at": "2026-12-06T16:01:06.192541+00:00",
+   "title_ru": "BitterSecurity/Decepticon",
+   "summary_ru": "Автономный хакерский агент для Red Team",
+   "description_ru": "Автономный хакерский агент для Red Team",
    "translation_status": "generated",
    "why_it_matters_ru": "",
    "use_cases_ru": [],
    "caveats_ru": [],
    "content_status": "ready",
    "quality_score": 82,
-   "published_at": "2026-12-05T15:59:03.255683+00:00"
+   "published_at": "2026-12-06T16:01:06.192541+00:00"
   },
   {
    "url": "https://github.com/eslint/eslint/discussions/21626",
@@ -1158,114 +1266,6 @@
    "content_status": "ready",
    "quality_score": 82,
    "published_at": "2026-12-03T08:25:41.133880+00:00"
-  },
-  {
-   "url": "https://github.com/abedegno/borland-reborn",
-   "url_key": "github.com/abedegno/borland-reborn",
-   "canonical_url": "https://github.com/abedegno/borland-reborn",
-   "title": "Borland's DOS compilers, rebuilt from their own binaries",
-   "title_original": "Borland's DOS compilers, rebuilt from their own binaries",
-   "description": "Borland's DOS compilers, recovered as source that rebuilds the original binaries byte for byte. First up: Borland C++ 2.0's BCC.EXE. - abedegno/borland-reborn",
-   "image": "https://repository-images.githubusercontent.com/1455056972/637cd5ed-6659-42e1-8ed0-948c02cf0956",
-   "media_kind": "image",
-   "source": "Hacker News",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://github.com/abedegno/borland-reborn"
-    }
-   ],
-   "source_count": 1,
-   "type": "github",
-   "category": "design",
-   "topic": "dev-tools",
-   "topic_name": "Инструменты разработки",
-   "domain": "github.com",
-   "score": 85,
-   "source_score": 85,
-   "found_at": "2026-11-29T15:55:21.942934+00:00",
-   "title_ru": "Borland's DOS compilers, rebuilt from their own binaries",
-   "summary_ru": "Компиляторы DOS компании Borland, восстановленные как исходный код, который побайтово перестраивает исходные двоичные файлы. Сначала: BCC.EXE Borland C++ 2.0. - абеденьо/борланд-реборн",
-   "description_ru": "Компиляторы DOS компании Borland, восстановленные как исходный код, который побайтово перестраивает исходные двоичные файлы. Сначала: BCC.EXE Borland C++ 2.0. - абеденьо/борланд-реборн",
-   "translation_status": "generated",
-   "why_it_matters_ru": "",
-   "use_cases_ru": [],
-   "caveats_ru": [],
-   "content_status": "ready",
-   "quality_score": 82,
-   "published_at": "2026-11-29T15:55:21.942934+00:00"
-  },
-  {
-   "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention",
-   "url_key": "eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention",
-   "canonical_url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention",
-   "title": "Disk Utility needs loving care and attention",
-   "title_original": "Disk Utility needs loving care and attention",
-   "description": "One of the few dating back 26 years, is it Apple’s most unloved app? Now it not only changes the size of disk images behind your back, but then lock you out of correcting that.",
-   "image": "https://eclecticlight.co/wp-content/uploads/2017/10/diskutilsierra01.png",
-   "media_kind": "image",
-   "source": "Hacker News",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention"
-    }
-   ],
-   "source_count": 1,
-   "type": "site",
-   "category": "tools",
-   "topic": "dev-tools",
-   "topic_name": "Инструменты разработки",
-   "domain": "eclecticlight.co",
-   "score": 86,
-   "source_score": 86,
-   "found_at": "2026-11-29T15:55:21.942934+00:00",
-   "title_ru": "Дисковая утилита требует любящей заботы и внимания",
-   "summary_ru": "Одно из немногих приложений, выпущенных 26 лет назад, это самое нелюбимое приложение Apple? Теперь он не только меняет размер образов дисков за вашей спиной, но и лишает вас возможности это исправить.",
-   "description_ru": "Одно из немногих приложений, выпущенных 26 лет назад, это самое нелюбимое приложение Apple? Теперь он не только меняет размер образов дисков за вашей спиной, но и лишает вас возможности это исправить.",
-   "translation_status": "generated",
-   "why_it_matters_ru": "",
-   "use_cases_ru": [],
-   "caveats_ru": [],
-   "content_status": "ready",
-   "quality_score": 82,
-   "published_at": "2026-11-29T15:55:21.942934+00:00"
-  },
-  {
-   "url": "https://github.com/figma/mcp-server-guide",
-   "url_key": "github.com/figma/mcp-server-guide",
-   "canonical_url": "https://github.com/figma/mcp-server-guide",
-   "title": "figma/mcp-server-guide",
-   "title_original": "figma/mcp-server-guide",
-   "description": "A guide on how to use the Figma MCP server",
-   "image": "https://opengraph.githubassets.com/1/figma/mcp-server-guide",
-   "media_kind": "image",
-   "source": "GitHub Trending",
-   "sources": [
-    {
-     "name": "GitHub Trending",
-     "url": "https://github.com/figma/mcp-server-guide"
-    }
-   ],
-   "source_count": 1,
-   "type": "github",
-   "category": "design",
-   "topic": "ai-agents",
-   "topic_name": "AI / агенты",
-   "domain": "github.com",
-   "score": 36,
-   "source_score": 36,
-   "found_at": "2026-12-05T15:59:03.255683+00:00",
-   "title_ru": "figma/mcp-server-guide",
-   "summary_ru": "Руководство по использованию сервера Figma MCP",
-   "description_ru": "Руководство по использованию сервера Figma MCP",
-   "translation_status": "generated",
-   "why_it_matters_ru": "",
-   "use_cases_ru": [],
-   "caveats_ru": [],
-   "content_status": "ready",
-   "quality_score": 81,
-   "published_at": "2026-12-05T15:59:03.255683+00:00"
   }
  ]
 }

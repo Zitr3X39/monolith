@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updated_at": "2026-12-06T14:20:06.044Z",
+ "updated_at": "2026-12-06T16:01:07+00:00",
  "items": [
   {
    "url": "https://vt.tiktok.com/ZSsvpLvQE",
    "url_key": "vt.tiktok.com/zssvplvqe",
-   "title": "ZSsvpLvQE",
+   "title": "TikTok - Make Your Day",
    "description": "",
    "note": "",
    "domain": "vt.tiktok.com",
@@ -15,8 +15,9 @@
    "tags": [],
    "favorite": false,
    "stars": 0,
-   "enriched": false,
-   "added_at": "2026-12-06T14:20:04.242Z"
+   "enriched": true,
+   "added_at": "2026-12-06T14:20:04.242Z",
+   "desc_tries": 1
   },
   {
    "url": "https://github.com/debpalash/voicestudio",
@@ -110,9 +111,10 @@
    "source": "Вручную",
    "tags": [],
    "favorite": false,
-   "stars": 17323,
+   "stars": 17330,
    "enriched": true,
-   "added_at": "2026-12-06T13:43:28.148Z"
+   "added_at": "2026-12-06T13:43:28.148Z",
+   "desc_tries": 1
   },
   {
    "url": "https://oss.girl-agent.com/",
@@ -505,7 +507,7 @@
    "stars": 0,
    "enriched": false,
    "added_at": "2026-09-20T13:43:22.235Z",
-   "desc_tries": 75
+   "desc_tries": 76
   },
   {
    "url": "https://badvino-ctrl.github.io/IIOL/design/v77.html",
