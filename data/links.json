@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-06T13:48:25.995Z",
+ "updated_at": "2026-12-06T14:15:42.584Z",
  "items": [
+  {
+   "url": "https://github.com/debpalash/voicestudio",
+   "url_key": "github.com/debpalash/voicestudio",
+   "title": "debpalash/VoiceStudio",
+   "description": "VoiceStudio — это полностью локальная альтернатива ElevenLabs с открытым исходным кодом, позволяющая клонировать голос, создавать голосовой дизайн, дублировать видео, диктовку, транскрибировать и создавать аудиокниги на 646 языках. · Питон",
+   "note": "",
+   "domain": "github.com",
+   "category": "video",
+   "type": "github",
+   "source": "Вручную",
+   "tags": [],
+   "favorite": false,
+   "stars": 123960,
+   "enriched": true,
+   "added_at": "2026-12-06T14:15:40.541Z"
+  },
   {
    "url": "https://github.com/heydamir/unslop",
    "url_key": "github.com/heydamir/unslop",
