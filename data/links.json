@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-06T13:47:05.674Z",
+ "updated_at": "2026-12-06T13:48:25.995Z",
  "items": [
+  {
+   "url": "https://github.com/heydamir/unslop",
+   "url_key": "github.com/heydamir/unslop",
+   "title": "heydamir/unslop",
+   "description": "Навык Клода, который превращает виброкодированный пользовательский интерфейс, похожий на искусственный интеллект, в продуманный интерфейс · JavaScript",
+   "note": "",
+   "domain": "github.com",
+   "category": "other",
+   "type": "github",
+   "source": "Вручную",
+   "tags": [],
+   "favorite": false,
+   "stars": 26763,
+   "enriched": true,
+   "added_at": "2026-12-06T13:48:22.986Z"
+  },
   {
    "url": "https://github.com/affaan-m/ECC/tree/main",
    "url_key": "github.com/affaan-m/ecc/tree/main",
