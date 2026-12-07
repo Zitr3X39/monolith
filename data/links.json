@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-06T17:45:24.603Z",
+ "updated_at": "2026-12-07T20:21:01+00:00",
  "items": [
   {
    "url": "https://dribbble.com/",
@@ -15,14 +15,15 @@
    "tags": [],
    "favorite": false,
    "stars": 0,
-   "enriched": false,
-   "added_at": "2026-12-06T17:45:03.371Z"
+   "enriched": true,
+   "added_at": "2026-12-06T17:45:03.371Z",
+   "desc_tries": 1
   },
   {
    "url": "https://gameuidatabase.com/",
    "url_key": "gameuidatabase.com/",
-   "title": "gameuidatabase.com",
-   "description": "",
+   "title": "Game UI Database 2.0 | Welcome",
+   "description": "The ultimate tool for Game UI and Interface designers. Explore over 1,300 games and 55,000 UI screenshots. Browse and filter by category, animation, colour, material, layout, game genre, and more.",
    "note": "",
    "domain": "gameuidatabase.com",
    "category": "design",
@@ -31,8 +32,9 @@
    "tags": [],
    "favorite": false,
    "stars": 0,
-   "enriched": false,
-   "added_at": "2026-12-06T17:44:26.334Z"
+   "enriched": true,
+   "added_at": "2026-12-06T17:44:26.334Z",
+   "desc_tries": 1
   },
   {
    "url": "https://vt.tiktok.com/ZSsvpLvQE",
@@ -49,7 +51,7 @@
    "stars": 0,
    "enriched": true,
    "added_at": "2026-12-06T14:20:04.242Z",
-   "desc_tries": 1
+   "desc_tries": 2
   },
   {
    "url": "https://github.com/debpalash/voicestudio",
@@ -143,10 +145,10 @@
    "source": "Вручную",
    "tags": [],
    "favorite": false,
-   "stars": 17330,
+   "stars": 17379,
    "enriched": true,
    "added_at": "2026-12-06T13:43:28.148Z",
-   "desc_tries": 1
+   "desc_tries": 2
   },
   {
    "url": "https://oss.girl-agent.com/",
@@ -539,7 +541,7 @@
    "stars": 0,
    "enriched": false,
    "added_at": "2026-09-20T13:43:22.235Z",
-   "desc_tries": 76
+   "desc_tries": 77
   },
   {
    "url": "https://badvino-ctrl.github.io/IIOL/design/v77.html",
