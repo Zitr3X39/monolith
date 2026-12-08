@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-07T20:21:01+00:00",
+ "updated_at": "2026-12-08T14:20:38.352Z",
  "items": [
+  {
+   "url": "https://github.com/cloudai-x/threejs-skills",
+   "url_key": "github.com/cloudai-x/threejs-skills",
+   "title": "CloudAI-X/threejs-skills",
+   "description": "",
+   "note": "",
+   "domain": "github.com",
+   "category": "3d",
+   "type": "github",
+   "source": "Вручную",
+   "tags": [],
+   "favorite": false,
+   "stars": 4991,
+   "enriched": true,
+   "added_at": "2026-12-08T14:20:36.954Z"
+  },
   {
    "url": "https://dribbble.com/",
    "url_key": "dribbble.com/",
