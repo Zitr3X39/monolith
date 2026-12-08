@@ -1,12 +1,12 @@
 {
  "version": 1,
- "updated_at": "2026-12-08T14:20:38.352Z",
+ "updated_at": "2026-12-08T19:11:18+00:00",
  "items": [
   {
    "url": "https://github.com/cloudai-x/threejs-skills",
    "url_key": "github.com/cloudai-x/threejs-skills",
    "title": "CloudAI-X/threejs-skills",
-   "description": "",
+   "description": "Contribute to CloudAI-X/threejs-skills development by creating an account on GitHub.",
    "note": "",
    "domain": "github.com",
    "category": "3d",
@@ -14,9 +14,11 @@
    "source": "Вручную",
    "tags": [],
    "favorite": false,
-   "stars": 4991,
+   "stars": 5000,
    "enriched": true,
-   "added_at": "2026-12-08T14:20:36.954Z"
+   "added_at": "2026-12-08T14:20:36.954Z",
+   "desc_tries": 1,
+   "image": "https://opengraph.githubassets.com/abb04a208c8ad12b487b60866058e128887a05253ae2dc1d10e7d5da44df4572/CloudAI-X/threejs-skills"
   },
   {
    "url": "https://dribbble.com/",
@@ -33,7 +35,7 @@
    "stars": 0,
    "enriched": true,
    "added_at": "2026-12-06T17:45:03.371Z",
-   "desc_tries": 1
+   "desc_tries": 2
   },
   {
    "url": "https://gameuidatabase.com/",
@@ -67,7 +69,7 @@
    "stars": 0,
    "enriched": true,
    "added_at": "2026-12-06T14:20:04.242Z",
-   "desc_tries": 2
+   "desc_tries": 3
   },
   {
    "url": "https://github.com/debpalash/voicestudio",
@@ -161,10 +163,10 @@
    "source": "Вручную",
    "tags": [],
    "favorite": false,
-   "stars": 17379,
+   "stars": 17417,
    "enriched": true,
    "added_at": "2026-12-06T13:43:28.148Z",
-   "desc_tries": 2
+   "desc_tries": 3
   },
   {
    "url": "https://oss.girl-agent.com/",
@@ -557,7 +559,7 @@
    "stars": 0,
    "enriched": false,
    "added_at": "2026-09-20T13:43:22.235Z",
-   "desc_tries": 77
+   "desc_tries": 78
   },
   {
    "url": "https://badvino-ctrl.github.io/IIOL/design/v77.html",
