@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-08T19:11:18+00:00",
+ "updated_at": "2026-12-09T21:53:32+00:00",
  "items": [
   {
    "url": "https://github.com/cloudai-x/threejs-skills",
@@ -35,7 +35,7 @@
    "stars": 0,
    "enriched": true,
    "added_at": "2026-12-06T17:45:03.371Z",
-   "desc_tries": 2
+   "desc_tries": 3
   },
   {
    "url": "https://gameuidatabase.com/",
@@ -559,7 +559,7 @@
    "stars": 0,
    "enriched": false,
    "added_at": "2026-09-20T13:43:22.235Z",
-   "desc_tries": 78
+   "desc_tries": 79
   },
   {
    "url": "https://badvino-ctrl.github.io/IIOL/design/v77.html",
