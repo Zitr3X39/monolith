@@ -1,9 +1,9 @@
 {
  "version": 2,
- "updated_at": "2026-12-12T22:49:36.411864+00:00",
+ "updated_at": "2026-12-13T22:24:40.749183+00:00",
  "meta": {
-  "fresh": 19,
-  "rejected": 11,
+  "fresh": 15,
+  "rejected": 15,
   "ai": 0
  },
  "items": [
@@ -29,9 +29,9 @@
    "topic": "ai-agents",
    "topic_name": "AI / агенты",
    "domain": "github.com",
-   "score": 1273,
-   "source_score": 1273,
-   "found_at": "2026-12-12T22:49:36.411864+00:00",
+   "score": 1067,
+   "source_score": 1067,
+   "found_at": "2026-12-13T22:24:40.749183+00:00",
    "title_ru": "mksglu/context-mode",
    "summary_ru": "Бесплатный локальный плагин, который убирает вывод инструмента из контекстного окна вашего агента кодирования. Поиск в песочнице и SQLite FTS5, на 99 % меньше байтов в контексте. Работает с Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI и еще 4 агентами. Ноль телеметрии.",
    "description_ru": "Бесплатный локальный плагин, который убирает вывод инструмента из контекстного окна вашего агента кодирования. Поиск в песочнице и SQLite FTS5, на 99 % меньше байтов в контексте. Работает с Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI,",
@@ -41,7 +41,79 @@
    "caveats_ru": [],
    "content_status": "ready",
    "quality_score": 100,
-   "published_at": "2026-12-12T22:49:36.411864+00:00"
+   "published_at": "2026-12-13T22:24:40.749183+00:00"
+  },
+  {
+   "url": "https://github.com/cloudflare/security-audit-skill",
+   "url_key": "github.com/cloudflare/security-audit-skill",
+   "canonical_url": "https://github.com/cloudflare/security-audit-skill",
+   "title": "cloudflare/security-audit-skill",
+   "title_original": "cloudflare/security-audit-skill",
+   "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+   "image": "https://opengraph.githubassets.com/1/cloudflare/security-audit-skill",
+   "media_kind": "image",
+   "source": "GitHub Trending",
+   "sources": [
+    {
+     "name": "GitHub Trending",
+     "url": "https://github.com/cloudflare/security-audit-skill"
+    }
+   ],
+   "source_count": 1,
+   "type": "github",
+   "category": "ai-skills",
+   "topic": "ai-skills",
+   "topic_name": "AI-скиллы",
+   "domain": "github.com",
+   "score": 835,
+   "source_score": 835,
+   "found_at": "2026-12-13T22:24:40.749183+00:00",
+   "title_ru": "cloudflare/security-audit-skill",
+   "summary_ru": "Навыки кодировщика для многоэтапного аудита безопасности с независимо проверенными машиночитаемыми результатами.",
+   "description_ru": "Навыки кодировщика для многоэтапного аудита безопасности с независимо проверенными машиночитаемыми результатами.",
+   "translation_status": "generated",
+   "why_it_matters_ru": "",
+   "use_cases_ru": [],
+   "caveats_ru": [],
+   "content_status": "ready",
+   "quality_score": 100,
+   "published_at": "2026-12-13T22:24:40.749183+00:00"
+  },
+  {
+   "url": "https://github.com/twobirdsfly/Hentai-Park",
+   "url_key": "github.com/twobirdsfly/hentai-park",
+   "canonical_url": "https://github.com/twobirdsfly/Hentai-Park",
+   "title": "twobirdsfly/Hentai-Park",
+   "title_original": "twobirdsfly/Hentai-Park",
+   "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+   "image": "https://opengraph.githubassets.com/1/twobirdsfly/Hentai-Park",
+   "media_kind": "image",
+   "source": "GitHub Trending",
+   "sources": [
+    {
+     "name": "GitHub Trending",
+     "url": "https://github.com/twobirdsfly/Hentai-Park"
+    }
+   ],
+   "source_count": 1,
+   "type": "github",
+   "category": "vibecoding",
+   "topic": "dev-tools",
+   "topic_name": "Инструменты разработки",
+   "domain": "github.com",
+   "score": 1651,
+   "source_score": 1651,
+   "found_at": "2026-12-13T22:24:40.749183+00:00",
+   "title_ru": "twobirdsfly/Hentai-Park",
+   "summary_ru": "Кроссплатформенный клиент контента для взрослых для изображений, видео, аудио, романов и игровых ресурсов; унифицированный поиск, рейтинги, чтение, воспроизведение, подписки, офлайн-загрузки и контроль конфиденциальности.",
+   "description_ru": "Кроссплатформенный клиент контента для взрослых для изображений, видео, аудио, романов и игровых ресурсов; унифицированный поиск, рейтинги, чтение, воспроизведение, подписки, офлайн-загрузки и контроль конфиденциальности.",
+   "translation_status": "generated",
+   "why_it_matters_ru": "",
+   "use_cases_ru": [],
+   "caveats_ru": [],
+   "content_status": "ready",
+   "quality_score": 100,
+   "published_at": "2026-12-13T22:24:40.749183+00:00"
   },
   {
    "url": "https://github.com/BaaRai/ARTEX",
@@ -71,78 +143,6 @@
    "title_ru": "BaaRai/ARTEX",
    "summary_ru": "ARTEX: автономная система тестирования на проникновение с искусственным интеллектом. Самостоятельные, независимые от модели и подтвержденные фактами выводы. Сообщество-продолжение Осень-27/ARTEX, AGPL-3.0.",
    "description_ru": "ARTEX: автономная система тестирования на проникновение с искусственным интеллектом. Самостоятельные, независимые от модели и подтвержденные фактами выводы. Сообщество-продолжение Осень-27/ARTEX, AGPL-3.0.",
-   "translation_status": "generated",
-   "why_it_matters_ru": "",
-   "use_cases_ru": [],
-   "caveats_ru": [],
-   "content_status": "ready",
-   "quality_score": 100,
-   "published_at": "2026-12-12T22:49:36.411864+00:00"
-  },
-  {
-   "url": "https://github.com/cloudflare/security-audit-skill",
-   "url_key": "github.com/cloudflare/security-audit-skill",
-   "canonical_url": "https://github.com/cloudflare/security-audit-skill",
-   "title": "cloudflare/security-audit-skill",
-   "title_original": "cloudflare/security-audit-skill",
-   "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-   "image": "https://opengraph.githubassets.com/1/cloudflare/security-audit-skill",
-   "media_kind": "image",
-   "source": "GitHub Trending",
-   "sources": [
-    {
-     "name": "GitHub Trending",
-     "url": "https://github.com/cloudflare/security-audit-skill"
-    }
-   ],
-   "source_count": 1,
-   "type": "github",
-   "category": "ai-skills",
-   "topic": "ai-skills",
-   "topic_name": "AI-скиллы",
-   "domain": "github.com",
-   "score": 1418,
-   "source_score": 1418,
-   "found_at": "2026-12-12T22:49:36.411864+00:00",
-   "title_ru": "cloudflare/security-audit-skill",
-   "summary_ru": "Навыки кодировщика для многоэтапного аудита безопасности с независимо проверенными машиночитаемыми результатами.",
-   "description_ru": "Навыки кодировщика для многоэтапного аудита безопасности с независимо проверенными машиночитаемыми результатами.",
-   "translation_status": "generated",
-   "why_it_matters_ru": "",
-   "use_cases_ru": [],
-   "caveats_ru": [],
-   "content_status": "ready",
-   "quality_score": 100,
-   "published_at": "2026-12-12T22:49:36.411864+00:00"
-  },
-  {
-   "url": "https://github.com/twobirdsfly/Hentai-Park",
-   "url_key": "github.com/twobirdsfly/hentai-park",
-   "canonical_url": "https://github.com/twobirdsfly/Hentai-Park",
-   "title": "twobirdsfly/Hentai-Park",
-   "title_original": "twobirdsfly/Hentai-Park",
-   "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-   "image": "https://opengraph.githubassets.com/1/twobirdsfly/Hentai-Park",
-   "media_kind": "image",
-   "source": "GitHub Trending",
-   "sources": [
-    {
-     "name": "GitHub Trending",
-     "url": "https://github.com/twobirdsfly/Hentai-Park"
-    }
-   ],
-   "source_count": 1,
-   "type": "github",
-   "category": "vibecoding",
-   "topic": "dev-tools",
-   "topic_name": "Инструменты разработки",
-   "domain": "github.com",
-   "score": 1638,
-   "source_score": 1638,
-   "found_at": "2026-12-12T22:49:36.411864+00:00",
-   "title_ru": "twobirdsfly/Hentai-Park",
-   "summary_ru": "Кроссплатформенный клиент контента для взрослых для изображений, видео, аудио, романов и игровых ресурсов; унифицированный поиск, рейтинги, чтение, воспроизведение, подписки, офлайн-загрузки и контроль конфиденциальности.",
-   "description_ru": "Кроссплатформенный клиент контента для взрослых для изображений, видео, аудио, романов и игровых ресурсов; унифицированный поиск, рейтинги, чтение, воспроизведение, подписки, офлайн-загрузки и контроль конфиденциальности.",
    "translation_status": "generated",
    "why_it_matters_ru": "",
    "use_cases_ru": [],
@@ -440,42 +440,6 @@
    "published_at": "2026-12-07T20:20:56.190165+00:00"
   },
   {
-   "url": "https://anthropic.com/news/joint-statement-cryptography",
-   "url_key": "anthropic.com/news/joint-statement-cryptography",
-   "canonical_url": "https://anthropic.com/news/joint-statement-cryptography",
-   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-   "title_original": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-   "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-   "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-   "media_kind": "image",
-   "source": "Hacker News",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://anthropic.com/news/joint-statement-cryptography"
-    }
-   ],
-   "source_count": 1,
-   "type": "site",
-   "category": "vibecoding",
-   "topic": "ai-agents",
-   "topic_name": "AI / агенты",
-   "domain": "anthropic.com",
-   "score": 1189,
-   "source_score": 1189,
-   "found_at": "2026-12-06T16:01:06.192541+00:00",
-   "title_ru": "Совместное заявление Anthropic и OpenAI о последних достижениях в области криптографии",
-   "summary_ru": "Anthropic — это компания, занимающаяся безопасностью и исследованиями в области искусственного интеллекта, которая работает над созданием надежных, интерпретируемых и управляемых систем искусственного интеллекта.",
-   "description_ru": "Anthropic — это компания, занимающаяся безопасностью и исследованиями в области искусственного интеллекта, которая работает над созданием надежных, интерпретируемых и управляемых систем искусственного интеллекта.",
-   "translation_status": "generated",
-   "why_it_matters_ru": "",
-   "use_cases_ru": [],
-   "caveats_ru": [],
-   "content_status": "ready",
-   "quality_score": 100,
-   "published_at": "2026-12-06T16:01:06.192541+00:00"
-  },
-  {
    "url": "https://danshapiro.com/blog/2026/12/search-smuggling",
    "url_key": "danshapiro.com/blog/2026/12/search-smuggling",
    "canonical_url": "https://danshapiro.com/blog/2026/12/search-smuggling",
@@ -569,9 +533,9 @@
    "topic": "ai-agents",
    "topic_name": "AI / агенты",
    "domain": "github.com",
-   "score": 608,
-   "source_score": 608,
-   "found_at": "2026-12-12T22:49:36.411864+00:00",
+   "score": 606,
+   "source_score": 606,
+   "found_at": "2026-12-13T22:24:40.749183+00:00",
    "title_ru": "koala73/worldmonitor",
    "summary_ru": "Глобальная аналитическая панель с открытым исходным кодом в режиме реального времени, REST API и сервер MCP — актуальная геополитика, конфликты, узкие места доставки, рынки и страновые риски.",
    "description_ru": "Глобальная аналитическая панель с открытым исходным кодом в режиме реального времени, REST API и сервер MCP — актуальная геополитика, конфликты, узкие места доставки, рынки и страновые риски.",
@@ -581,7 +545,7 @@
    "caveats_ru": [],
    "content_status": "ready",
    "quality_score": 95,
-   "published_at": "2026-12-12T22:49:36.411864+00:00"
+   "published_at": "2026-12-13T22:24:40.749183+00:00"
   },
   {
    "url": "https://github.com/BitterSecurity/Decepticon",
@@ -908,42 +872,6 @@
    "published_at": "2026-12-08T19:11:08.914204+00:00"
   },
   {
-   "url": "https://github.com/ArnasDon/wacrm",
-   "url_key": "github.com/arnasdon/wacrm",
-   "canonical_url": "https://github.com/ArnasDon/wacrm",
-   "title": "ArnasDon/wacrm",
-   "title_original": "ArnasDon/wacrm",
-   "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
-   "image": "https://opengraph.githubassets.com/1/ArnasDon/wacrm",
-   "media_kind": "image",
-   "source": "GitHub Trending",
-   "sources": [
-    {
-     "name": "GitHub Trending",
-     "url": "https://github.com/ArnasDon/wacrm"
-    }
-   ],
-   "source_count": 1,
-   "type": "github",
-   "category": "automation",
-   "topic": "automation",
-   "topic_name": "Автоматизация",
-   "domain": "github.com",
-   "score": 357,
-   "source_score": 357,
-   "found_at": "2026-12-06T16:01:06.192541+00:00",
-   "title_ru": "ArnasDon/wacrm",
-   "summary_ru": "Самостоятельно размещаемый шаблон CRM для WhatsApp — общий почтовый ящик, контакты, каналы продаж, трансляции и автоматизация без кода. Разветвите его, заклеймите, примите его.",
-   "description_ru": "Самостоятельно размещаемый шаблон CRM для WhatsApp — общий почтовый ящик, контакты, каналы продаж, трансляции и автоматизация без кода. Разветвите его, заклеймите, примите его.",
-   "translation_status": "generated",
-   "why_it_matters_ru": "",
-   "use_cases_ru": [],
-   "caveats_ru": [],
-   "content_status": "ready",
-   "quality_score": 89,
-   "published_at": "2026-12-06T16:01:06.192541+00:00"
-  },
-  {
    "url": "https://inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
    "url_key": "inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
    "canonical_url": "https://inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
@@ -1052,42 +980,6 @@
    "published_at": "2026-12-07T20:20:56.190165+00:00"
   },
   {
-   "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-   "url_key": "github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-   "canonical_url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-   "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-   "title_original": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-   "description": "signatures based on draft-ietf-sshm-composite-sigs-01 as \"ssh-mldsa87-p384\" with the corresponding \"ssh-mldsa87-p384-cert\" certificate type Not yet enabled by default. ok mark...",
-   "image": "https://opengraph.githubassets.com/86c7547bd948f2cb48bb98652a42f0a022d83b914a3492fc361060a1d9d50c54/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-   "media_kind": "image",
-   "source": "Hacker News",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
-    }
-   ],
-   "source_count": 1,
-   "type": "github",
-   "category": "other",
-   "topic": "dev-tools",
-   "topic_name": "Инструменты разработки",
-   "domain": "github.com",
-   "score": 316,
-   "source_score": 316,
-   "found_at": "2026-12-06T16:01:06.192541+00:00",
-   "title_ru": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-   "summary_ru": "подписи на основе Draft-ietf-sshm-composite-sigs-01 как «ssh-mldsa87-p384» с соответствующим типом сертификата «ssh-mldsa87-p384-cert». По умолчанию еще не включено. ок, марк...",
-   "description_ru": "подписи на основе Draft-ietf-sshm-composite-sigs-01 как «ssh-mldsa87-p384» с соответствующим типом сертификата «ssh-mldsa87-p384-cert». По умолчанию еще не включено. ок, марк...",
-   "translation_status": "generated",
-   "why_it_matters_ru": "",
-   "use_cases_ru": [],
-   "caveats_ru": [],
-   "content_status": "ready",
-   "quality_score": 88,
-   "published_at": "2026-12-06T16:01:06.192541+00:00"
-  },
-  {
    "url": "https://github.com/weave-os/router",
    "url_key": "github.com/weave-os/router",
    "canonical_url": "https://github.com/weave-os/router",
@@ -1160,6 +1052,78 @@
    "published_at": "2026-12-09T21:53:31.886002+00:00"
   },
   {
+   "url": "https://github.com/abhinavxd/libredesk",
+   "url_key": "github.com/abhinavxd/libredesk",
+   "canonical_url": "https://github.com/abhinavxd/libredesk",
+   "title": "abhinavxd/libredesk",
+   "title_original": "abhinavxd/libredesk",
+   "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+   "image": "https://opengraph.githubassets.com/1/abhinavxd/libredesk",
+   "media_kind": "image",
+   "source": "GitHub Trending",
+   "sources": [
+    {
+     "name": "GitHub Trending",
+     "url": "https://github.com/abhinavxd/libredesk"
+    }
+   ],
+   "source_count": 1,
+   "type": "github",
+   "category": "other",
+   "topic": "dev-tools",
+   "topic_name": "Инструменты разработки",
+   "domain": "github.com",
+   "score": 247,
+   "source_score": 247,
+   "found_at": "2026-12-13T22:24:40.749183+00:00",
+   "title_ru": "abhinavxd/libredesk",
+   "summary_ru": "Автономная служба поддержки клиентов с открытым исходным кодом в одном двоичном файле. Облегченная альтернатива Intercom, Zendesk, Chatwoot.",
+   "description_ru": "Автономная служба поддержки клиентов с открытым исходным кодом в одном двоичном файле. Облегченная альтернатива Intercom, Zendesk, Chatwoot.",
+   "translation_status": "generated",
+   "why_it_matters_ru": "",
+   "use_cases_ru": [],
+   "caveats_ru": [],
+   "content_status": "ready",
+   "quality_score": 86,
+   "published_at": "2026-12-13T22:24:40.749183+00:00"
+  },
+  {
+   "url": "https://sid.ai/research/llm-output-vs-human-text",
+   "url_key": "sid.ai/research/llm-output-vs-human-text",
+   "canonical_url": "https://sid.ai/research/llm-output-vs-human-text",
+   "title": "AI is writing the equivalent of the public internet every 15 days",
+   "title_original": "AI is writing the equivalent of the public internet every 15 days",
+   "description": "We estimate that LLMs generated an indexed public web’s worth of output tokens every 15 days in 2026, and about 1.7x as many output tokens this year as humans have written across all digital sources. This paper explains the methodology.",
+   "image": "https://www.sid.ai/share.png",
+   "media_kind": "image",
+   "source": "Hacker News",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://sid.ai/research/llm-output-vs-human-text"
+    }
+   ],
+   "source_count": 1,
+   "type": "site",
+   "category": "vibecoding",
+   "topic": "ai-agents",
+   "topic_name": "AI / агенты",
+   "domain": "sid.ai",
+   "score": 241,
+   "source_score": 241,
+   "found_at": "2026-12-13T22:24:40.749183+00:00",
+   "title_ru": "ИИ пишет эквивалент общедоступного Интернета каждые 15 дней",
+   "summary_ru": "По нашим оценкам, LLM генерировали количество проиндексированных токенов вывода в публичной сети каждые 15 дней в 2026 году, а в этом году примерно в 1,7 раза больше токенов вывода, чем люди написали во всех цифровых источниках. В этой статье объясняется методология.",
+   "description_ru": "По нашим оценкам, LLM генерировали количество проиндексированных токенов вывода в публичной сети каждые 15 дней в 2026 году, а в этом году примерно в 1,7 раза больше токенов вывода, чем люди написали во всех цифровых источниках. В этой стат",
+   "translation_status": "generated",
+   "why_it_matters_ru": "",
+   "use_cases_ru": [],
+   "caveats_ru": [],
+   "content_status": "ready",
+   "quality_score": 86,
+   "published_at": "2026-12-13T22:24:40.749183+00:00"
+  },
+  {
    "url": "https://github.com/CopilotKit/OpenBot",
    "url_key": "github.com/copilotkit/openbot",
    "canonical_url": "https://github.com/CopilotKit/OpenBot",
@@ -1230,6 +1194,42 @@
    "content_status": "ready",
    "quality_score": 86,
    "published_at": "2026-12-12T22:49:36.411864+00:00"
+  },
+  {
+   "url": "https://github.com/AlexsJones/llmfit",
+   "url_key": "github.com/alexsjones/llmfit",
+   "canonical_url": "https://github.com/AlexsJones/llmfit",
+   "title": "AlexsJones/llmfit",
+   "title_original": "AlexsJones/llmfit",
+   "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+   "image": "https://opengraph.githubassets.com/1/AlexsJones/llmfit",
+   "media_kind": "image",
+   "source": "GitHub Trending",
+   "sources": [
+    {
+     "name": "GitHub Trending",
+     "url": "https://github.com/AlexsJones/llmfit"
+    }
+   ],
+   "source_count": 1,
+   "type": "github",
+   "category": "vibecoding",
+   "topic": "ai-agents",
+   "topic_name": "AI / агенты",
+   "domain": "github.com",
+   "score": 193,
+   "source_score": 193,
+   "found_at": "2026-12-13T22:24:40.749183+00:00",
+   "title_ru": "AlexsJones/llmfit",
+   "summary_ru": "Сотни моделей и поставщиков. Одна команда, чтобы узнать, что работает на вашем оборудовании.",
+   "description_ru": "Сотни моделей и поставщиков. Одна команда, чтобы узнать, что работает на вашем оборудовании.",
+   "translation_status": "generated",
+   "why_it_matters_ru": "",
+   "use_cases_ru": [],
+   "caveats_ru": [],
+   "content_status": "ready",
+   "quality_score": 85,
+   "published_at": "2026-12-13T22:24:40.749183+00:00"
   },
   {
    "url": "https://github.com/forcedotcom/sf-skills",
