@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-14T15:21:48.544Z",
+ "updated_at": "2026-12-14T15:22:00.815Z",
  "items": [
   {
    "url": "https://github.com/petergyang/no-ai-slop",
@@ -137,7 +137,7 @@
    "description": "Снимайте видео на уже имеющемся у вас компьютере. FreeVideo запускает MiniMax H3 всего с 8 ГБ видеопамяти и 16 ГБ ОЗУ и адаптирует путь ускорения к вашему оборудованию. · Питон",
    "note": "",
    "domain": "github.com",
-   "category": "video",
+   "category": "design",
    "type": "github",
    "source": "Вручную",
    "tags": [],
