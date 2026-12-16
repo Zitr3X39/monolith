@@ -1,12 +1,84 @@
 {
  "version": 2,
- "updated_at": "2026-12-16T02:42:25.069197+00:00",
+ "updated_at": "2026-12-16T17:39:54.621090+00:00",
  "meta": {
-  "fresh": 17,
-  "rejected": 10,
+  "fresh": 18,
+  "rejected": 12,
   "ai": 0
  },
  "items": [
+  {
+   "url": "https://github.com/danieldaeschle/rusty-teams",
+   "url_key": "github.com/danieldaeschle/rusty-teams",
+   "canonical_url": "https://github.com/danieldaeschle/rusty-teams",
+   "title": "danieldaeschle/rusty-teams",
+   "title_original": "danieldaeschle/rusty-teams",
+   "description": "A fast, native Microsoft Teams chat client.",
+   "image": "https://opengraph.githubassets.com/1/danieldaeschle/rusty-teams",
+   "media_kind": "image",
+   "source": "GitHub Trending",
+   "sources": [
+    {
+     "name": "GitHub Trending",
+     "url": "https://github.com/danieldaeschle/rusty-teams"
+    }
+   ],
+   "source_count": 1,
+   "type": "github",
+   "category": "tools",
+   "topic": "dev-tools",
+   "topic_name": "Инструменты разработки",
+   "domain": "github.com",
+   "score": 830,
+   "source_score": 830,
+   "found_at": "2026-12-16T17:39:54.621090+00:00",
+   "title_ru": "danieldaeschle/rusty-teams",
+   "summary_ru": "Быстрый встроенный чат-клиент Microsoft Teams.",
+   "description_ru": "Быстрый встроенный чат-клиент Microsoft Teams.",
+   "translation_status": "generated",
+   "why_it_matters_ru": "",
+   "use_cases_ru": [],
+   "caveats_ru": [],
+   "content_status": "ready",
+   "quality_score": 100,
+   "published_at": "2026-12-16T17:39:54.621090+00:00"
+  },
+  {
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "url_key": "github.com/shanraisshan/claude-code-best-practice",
+   "canonical_url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "title": "shanraisshan/claude-code-best-practice",
+   "title_original": "shanraisshan/claude-code-best-practice",
+   "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+   "image": "https://opengraph.githubassets.com/1/shanraisshan/claude-code-best-practice",
+   "media_kind": "image",
+   "source": "GitHub Trending",
+   "sources": [
+    {
+     "name": "GitHub Trending",
+     "url": "https://github.com/shanraisshan/claude-code-best-practice"
+    }
+   ],
+   "source_count": 1,
+   "type": "github",
+   "category": "vibecoding",
+   "topic": "ai-agents",
+   "topic_name": "AI / агенты",
+   "domain": "github.com",
+   "score": 899,
+   "source_score": 899,
+   "found_at": "2026-12-16T17:39:54.621090+00:00",
+   "title_ru": "shanraisshan/claude-code-best-practice",
+   "summary_ru": "от вайб-кодирования до агентной инженерии — практика делает Клода идеальным",
+   "description_ru": "от вайб-кодирования до агентной инженерии — практика делает Клода идеальным",
+   "translation_status": "generated",
+   "why_it_matters_ru": "",
+   "use_cases_ru": [],
+   "caveats_ru": [],
+   "content_status": "ready",
+   "quality_score": 100,
+   "published_at": "2026-12-16T17:39:54.621090+00:00"
+  },
   {
    "url": "https://github.com/BitterSecurity/Decepticon",
    "url_key": "github.com/bittersecurity/decepticon",
@@ -29,9 +101,9 @@
    "topic": "ai-agents",
    "topic_name": "AI / агенты",
    "domain": "github.com",
-   "score": 1685,
-   "source_score": 1685,
-   "found_at": "2026-12-16T02:42:25.069197+00:00",
+   "score": 2615,
+   "source_score": 2615,
+   "found_at": "2026-12-16T17:39:54.621090+00:00",
    "title_ru": "BitterSecurity/Decepticon",
    "summary_ru": "Автономный агент взлома для Red Team",
    "description_ru": "Автономный агент взлома для Red Team",
@@ -41,7 +113,7 @@
    "caveats_ru": [],
    "content_status": "ready",
    "quality_score": 100,
-   "published_at": "2026-12-16T02:42:25.069197+00:00"
+   "published_at": "2026-12-16T17:39:54.621090+00:00"
   },
   {
    "url": "https://github.com/horizon-rust/horizon",
@@ -65,9 +137,9 @@
    "topic": "dev-tools",
    "topic_name": "Инструменты разработки",
    "domain": "github.com",
-   "score": 1216,
-   "source_score": 1216,
-   "found_at": "2026-12-16T02:42:25.069197+00:00",
+   "score": 1040,
+   "source_score": 1040,
+   "found_at": "2026-12-16T17:39:54.621090+00:00",
    "title_ru": "horizon-rust/horizon",
    "summary_ru": "Майнкрафт 26.3 переписан на Rust.",
    "description_ru": "Майнкрафт 26.3 переписан на Rust.",
@@ -77,7 +149,7 @@
    "caveats_ru": [],
    "content_status": "ready",
    "quality_score": 100,
-   "published_at": "2026-12-16T02:42:25.069197+00:00"
+   "published_at": "2026-12-16T17:39:54.621090+00:00"
   },
   {
    "url": "https://github.com/twobirdsfly/Hentai-Park",
@@ -476,42 +548,6 @@
    "published_at": "2026-12-12T22:49:36.411864+00:00"
   },
   {
-   "url": "https://github.com/danieldaeschle/rusty-teams",
-   "url_key": "github.com/danieldaeschle/rusty-teams",
-   "canonical_url": "https://github.com/danieldaeschle/rusty-teams",
-   "title": "danieldaeschle/rusty-teams",
-   "title_original": "danieldaeschle/rusty-teams",
-   "description": "A fast, native Microsoft Teams chat client.",
-   "image": "https://opengraph.githubassets.com/1/danieldaeschle/rusty-teams",
-   "media_kind": "image",
-   "source": "GitHub Trending",
-   "sources": [
-    {
-     "name": "GitHub Trending",
-     "url": "https://github.com/danieldaeschle/rusty-teams"
-    }
-   ],
-   "source_count": 1,
-   "type": "github",
-   "category": "tools",
-   "topic": "dev-tools",
-   "topic_name": "Инструменты разработки",
-   "domain": "github.com",
-   "score": 621,
-   "source_score": 621,
-   "found_at": "2026-12-16T02:42:25.069197+00:00",
-   "title_ru": "danieldaeschle/rusty-teams",
-   "summary_ru": "Быстрый встроенный чат-клиент Microsoft Teams.",
-   "description_ru": "Быстрый встроенный чат-клиент Microsoft Teams.",
-   "translation_status": "generated",
-   "why_it_matters_ru": "",
-   "use_cases_ru": [],
-   "caveats_ru": [],
-   "content_status": "ready",
-   "quality_score": 96,
-   "published_at": "2026-12-16T02:42:25.069197+00:00"
-  },
-  {
    "url": "https://github.com/zed-industries/gpui",
    "url_key": "github.com/zed-industries/gpui",
    "canonical_url": "https://github.com/zed-industries/gpui",
@@ -618,6 +654,42 @@
    "content_status": "ready",
    "quality_score": 94,
    "published_at": "2026-12-15T02:58:28.395610+00:00"
+  },
+  {
+   "url": "https://github.com/Zaneris/passenger",
+   "url_key": "github.com/zaneris/passenger",
+   "canonical_url": "https://github.com/Zaneris/passenger",
+   "title": "Zaneris/passenger",
+   "title_original": "Zaneris/passenger",
+   "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+   "image": "https://opengraph.githubassets.com/1/Zaneris/passenger",
+   "media_kind": "image",
+   "source": "GitHub Trending",
+   "sources": [
+    {
+     "name": "GitHub Trending",
+     "url": "https://github.com/Zaneris/passenger"
+    }
+   ],
+   "source_count": 1,
+   "type": "github",
+   "category": "vibecoding",
+   "topic": "ai-agents",
+   "topic_name": "AI / агенты",
+   "domain": "github.com",
+   "score": 521,
+   "source_score": 521,
+   "found_at": "2026-12-16T17:39:54.621090+00:00",
+   "title_ru": "Zaneris/passenger",
+   "summary_ru": "IDE с открытым исходным кодом для C# и .NET, созданная с помощью Avalonia, для Windows, macOS и Linux: редактор на базе Roslyn, собственный отладчик с горячей перезагрузкой, профилировщик ЦП и памяти, инструменты XAML для Avalonia и WPF, а также сервер MCP для агентов кодирования.",
+   "description_ru": "IDE с открытым исходным кодом для C# и .NET, созданная с помощью Avalonia, для Windows, macOS и Linux: редактор на базе Roslyn, собственный отладчик с горячей перезагрузкой, профилировщик ЦП и памяти, инструменты XAML для Avalonia и WPF, а ",
+   "translation_status": "generated",
+   "why_it_matters_ru": "",
+   "use_cases_ru": [],
+   "caveats_ru": [],
+   "content_status": "ready",
+   "quality_score": 93,
+   "published_at": "2026-12-16T17:39:54.621090+00:00"
   },
   {
    "url": "https://gemini.google/overview/agent",
@@ -800,6 +872,42 @@
    "published_at": "2026-12-09T21:53:31.886002+00:00"
   },
   {
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+   "url_key": "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+   "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+   "title": "Gemini Titanium",
+   "title_original": "Gemini Titanium",
+   "description": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+   "media_kind": "image",
+   "source": "Hacker News",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense"
+    }
+   ],
+   "source_count": 1,
+   "type": "site",
+   "category": "other",
+   "topic": "ai-agents",
+   "topic_name": "AI / агенты",
+   "domain": "blog.google",
+   "score": 268,
+   "source_score": 268,
+   "found_at": "2026-12-16T17:39:54.621090+00:00",
+   "title_ru": "Близнецы Титан",
+   "summary_ru": "Gemini Titanium — это наша передовая модель кибербезопасности с самыми современными характеристиками киберзащиты.",
+   "description_ru": "Gemini Titanium — это наша передовая модель кибербезопасности с самыми современными характеристиками киберзащиты.",
+   "translation_status": "generated",
+   "why_it_matters_ru": "",
+   "use_cases_ru": [],
+   "caveats_ru": [],
+   "content_status": "ready",
+   "quality_score": 87,
+   "published_at": "2026-12-16T17:39:54.621090+00:00"
+  },
+  {
    "url": "https://github.com/weave-os/router",
    "url_key": "github.com/weave-os/router",
    "canonical_url": "https://github.com/weave-os/router",
@@ -980,6 +1088,42 @@
    "published_at": "2026-12-12T22:49:36.411864+00:00"
   },
   {
+   "url": "https://apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory",
+   "url_key": "apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory",
+   "canonical_url": "https://apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory",
+   "title": "Micron and Apple expand partnership with American-made memory",
+   "title_original": "Micron and Apple expand partnership with American-made memory",
+   "description": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.",
+   "image": "https://www.apple.com/newsroom/images/default/apple-logo-og.jpg?202612161416",
+   "media_kind": "image",
+   "source": "Hacker News",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory"
+    }
+   ],
+   "source_count": 1,
+   "type": "site",
+   "category": "automation",
+   "topic": "automation",
+   "topic_name": "Автоматизация",
+   "domain": "apple.com",
+   "score": 210,
+   "source_score": 210,
+   "found_at": "2026-12-16T17:39:54.621090+00:00",
+   "title_ru": "Micron и Apple расширяют сотрудничество с памятью американского производства",
+   "summary_ru": "Micron Technology, Inc. и Apple сегодня объявили о заключении ряда стратегических соглашений, расширяющих их давнее партнерство.",
+   "description_ru": "Micron Technology, Inc. и Apple сегодня объявили о заключении ряда стратегических соглашений, расширяющих их давнее партнерство.",
+   "translation_status": "generated",
+   "why_it_matters_ru": "",
+   "use_cases_ru": [],
+   "caveats_ru": [],
+   "content_status": "ready",
+   "quality_score": 85,
+   "published_at": "2026-12-16T17:39:54.621090+00:00"
+  },
+  {
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
    "url_key": "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
    "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
@@ -1088,184 +1232,40 @@
    "published_at": "2026-12-11T23:59:37.332248+00:00"
   },
   {
-   "url": "https://github.com/Genymobile/scrcpy",
-   "url_key": "github.com/genymobile/scrcpy",
-   "canonical_url": "https://github.com/Genymobile/scrcpy",
-   "title": "Genymobile/scrcpy",
-   "title_original": "Genymobile/scrcpy",
-   "description": "Display and control your Android device",
-   "image": "https://opengraph.githubassets.com/1/Genymobile/scrcpy",
+   "url": "https://github.com/jamwithai/production-agentic-rag-course",
+   "url_key": "github.com/jamwithai/production-agentic-rag-course",
+   "canonical_url": "https://github.com/jamwithai/production-agentic-rag-course",
+   "title": "jamwithai/production-agentic-rag-course",
+   "title_original": "jamwithai/production-agentic-rag-course",
+   "description": "Contribute to jamwithai/production-agentic-rag-course development by creating an account on GitHub.",
+   "image": "https://opengraph.githubassets.com/1/jamwithai/production-agentic-rag-course",
    "media_kind": "image",
    "source": "GitHub Trending",
    "sources": [
     {
      "name": "GitHub Trending",
-     "url": "https://github.com/Genymobile/scrcpy"
+     "url": "https://github.com/jamwithai/production-agentic-rag-course"
     }
    ],
    "source_count": 1,
    "type": "github",
-   "category": "other",
-   "topic": "dev-tools",
-   "topic_name": "Инструменты разработки",
-   "domain": "github.com",
-   "score": 174,
-   "source_score": 174,
-   "found_at": "2026-12-15T02:58:28.395610+00:00",
-   "title_ru": "Genymobile/scrcpy",
-   "summary_ru": "Отображение и управление вашим устройством Android",
-   "description_ru": "Отображение и управление вашим устройством Android",
-   "translation_status": "generated",
-   "why_it_matters_ru": "",
-   "use_cases_ru": [],
-   "caveats_ru": [],
-   "content_status": "ready",
-   "quality_score": 84,
-   "published_at": "2026-12-15T02:58:28.395610+00:00"
-  },
-  {
-   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
-   "url_key": "simonwillison.net/2026/dec/13/astra-is-a-beast",
-   "canonical_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
-   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-   "title_original": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-   "description": "It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for …",
-   "image": "https://static.simonwillison.net/static/2026/triptych.jpg",
-   "media_kind": "image",
-   "source": "Hacker News",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast"
-    }
-   ],
-   "source_count": 1,
-   "type": "site",
-   "category": "3d",
-   "topic": "ai-agents",
-   "topic_name": "AI / агенты",
-   "domain": "simonwillison.net",
-   "score": 171,
-   "source_score": 171,
-   "found_at": "2026-12-15T02:58:28.395610+00:00",
-   "title_ru": "GPT-6.3 Astra — настоящий зверь в создании видео и 3D-моделировании.",
-   "summary_ru": "В целом он был доступен всего около 48 часов, но быстро становится очевидным, что одна из самых впечатляющих возможностей нового GPT-6.3 Astra от OpenAI — это его способность…",
-   "description_ru": "В целом он был доступен всего около 48 часов, но быстро становится очевидным, что одна из самых впечатляющих возможностей нового GPT-6.3 Astra от OpenAI — это его способность…",
-   "translation_status": "generated",
-   "why_it_matters_ru": "",
-   "use_cases_ru": [],
-   "caveats_ru": [],
-   "content_status": "ready",
-   "quality_score": 84,
-   "published_at": "2026-12-15T02:58:28.395610+00:00"
-  },
-  {
-   "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor",
-   "url_key": "presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor",
-   "canonical_url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor",
-   "title": "Unauthorized access to the information system of France's Ministry of Finance",
-   "title_original": "Unauthorized access to the information system of France's Ministry of Finance",
-   "description": "COMMUNIQUÉ DE PRESSE Paris, le 11 décembre 2026 N°1323 Accès illégitime au système d’informationde la direction générale du Trésor Le système informatique de la direction générale du Trésor fait actuellement face à une cyberattaque. Dans la nuit du 9 au 10 décembre, un acteur malveillant a exploité une récente faille critique […]",
-   "image": "https://economie-gouv.epresspack.me/storage/clients/125/min-mefsien_1797035766.jpg",
-   "media_kind": "image",
-   "source": "Hacker News",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor"
-    }
-   ],
-   "source_count": 1,
-   "type": "site",
-   "category": "other",
-   "topic": "dev-tools",
-   "topic_name": "Инструменты разработки",
-   "domain": "presse.economie.gouv.fr",
-   "score": 142,
-   "source_score": 142,
-   "found_at": "2026-12-15T02:58:28.395610+00:00",
-   "title_ru": "Несанкционированный доступ к информационной системе Министерства финансов Франции",
-   "summary_ru": "ПРЕСС-РЕЛИЗ Париж, 11 декабря 2026 г. № 1323 Незаконный доступ к информационной системе Главного управления казначейства В настоящее время ИТ-система Главного управления казначейства подвергается кибератаке. В ночь с 9 на 10 декабря злоумышленник воспользовался недавней критической уязвимостью […]",
-   "description_ru": "ПРЕСС-РЕЛИЗ Париж, 11 декабря 2026 г. № 1323 Незаконный доступ к информационной системе Главного управления казначейства В настоящее время ИТ-система Главного управления казначейства подвергается кибератаке. В ночь с 9 на 10 декабря злоумыш",
-   "translation_status": "generated",
-   "why_it_matters_ru": "",
-   "use_cases_ru": [],
-   "caveats_ru": [],
-   "content_status": "ready",
-   "quality_score": 84,
-   "published_at": "2026-12-15T02:58:28.395610+00:00"
-  },
-  {
-   "url": "https://github.com/shiyu-coder/Kronos",
-   "url_key": "github.com/shiyu-coder/kronos",
-   "canonical_url": "https://github.com/shiyu-coder/Kronos",
-   "title": "shiyu-coder/Kronos",
-   "title_original": "shiyu-coder/Kronos",
-   "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-   "image": "https://opengraph.githubassets.com/1/shiyu-coder/Kronos",
-   "media_kind": "image",
-   "source": "GitHub Trending",
-   "sources": [
-    {
-     "name": "GitHub Trending",
-     "url": "https://github.com/shiyu-coder/Kronos"
-    }
-   ],
-   "source_count": 1,
-   "type": "github",
-   "category": "other",
-   "topic": "dev-tools",
-   "topic_name": "Инструменты разработки",
-   "domain": "github.com",
-   "score": 76,
-   "source_score": 76,
-   "found_at": "2026-12-16T02:42:25.069197+00:00",
-   "title_ru": "shiyu-coder/Kronos",
-   "summary_ru": "Кронос: базовая модель языка финансовых рынков",
-   "description_ru": "Кронос: базовая модель языка финансовых рынков",
-   "translation_status": "generated",
-   "why_it_matters_ru": "",
-   "use_cases_ru": [],
-   "caveats_ru": [],
-   "content_status": "ready",
-   "quality_score": 82,
-   "published_at": "2026-12-16T02:42:25.069197+00:00"
-  },
-  {
-   "url": "https://thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
-   "url_key": "thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
-   "canonical_url": "https://thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
-   "title": "AI was cheap until we couldn't work without it",
-   "title_original": "AI was cheap until we couldn't work without it",
-   "description": "Four years after ChatGPT arrived as a free research preview, OpenAI has introduced a computer assistant that could consume $18 to $20 in purchased credits",
-   "image": "https://www.thepricer.org/wp-content/uploads/2026/12/late-stage-artificial-intelligence-ai-was-cheap.webp",
-   "media_kind": "image",
-   "source": "Hacker News",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it"
-    }
-   ],
-   "source_count": 1,
-   "type": "site",
    "category": "vibecoding",
    "topic": "ai-agents",
    "topic_name": "AI / агенты",
-   "domain": "thepricer.org",
-   "score": 85,
-   "source_score": 85,
-   "found_at": "2026-12-16T02:42:25.069197+00:00",
-   "title_ru": "ИИ был дешевым, пока мы не могли без него работать",
-   "summary_ru": "Через четыре года после того, как ChatGPT появился в качестве бесплатной исследовательской предварительной версии, OpenAI представила компьютерного помощника, который может потреблять от 18 до 20 долларов в виде приобретенных кредитов.",
-   "description_ru": "Через четыре года после того, как ChatGPT появился в качестве бесплатной исследовательской предварительной версии, OpenAI представила компьютерного помощника, который может потреблять от 18 до 20 долларов в виде приобретенных кредитов.",
+   "domain": "github.com",
+   "score": 170,
+   "source_score": 170,
+   "found_at": "2026-12-16T17:39:54.621090+00:00",
+   "title_ru": "jamwithai/production-agentic-rag-course",
+   "summary_ru": "Внесите свой вклад в разработку jamwithai/production-agentic-rag-course, создав учетную запись на GitHub.",
+   "description_ru": "Внесите свой вклад в разработку jamwithai/production-agentic-rag-course, создав учетную запись на GitHub.",
    "translation_status": "generated",
    "why_it_matters_ru": "",
    "use_cases_ru": [],
    "caveats_ru": [],
    "content_status": "ready",
-   "quality_score": 82,
-   "published_at": "2026-12-16T02:42:25.069197+00:00"
+   "quality_score": 84,
+   "published_at": "2026-12-16T17:39:54.621090+00:00"
   }
  ]
 }
