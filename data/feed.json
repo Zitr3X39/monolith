@@ -1,48 +1,12 @@
 {
  "version": 2,
- "updated_at": "2026-12-16T17:39:54.621090+00:00",
+ "updated_at": "2026-12-17T13:53:03.775383+00:00",
  "meta": {
-  "fresh": 18,
-  "rejected": 12,
+  "fresh": 12,
+  "rejected": 17,
   "ai": 0
  },
  "items": [
-  {
-   "url": "https://github.com/danieldaeschle/rusty-teams",
-   "url_key": "github.com/danieldaeschle/rusty-teams",
-   "canonical_url": "https://github.com/danieldaeschle/rusty-teams",
-   "title": "danieldaeschle/rusty-teams",
-   "title_original": "danieldaeschle/rusty-teams",
-   "description": "A fast, native Microsoft Teams chat client.",
-   "image": "https://opengraph.githubassets.com/1/danieldaeschle/rusty-teams",
-   "media_kind": "image",
-   "source": "GitHub Trending",
-   "sources": [
-    {
-     "name": "GitHub Trending",
-     "url": "https://github.com/danieldaeschle/rusty-teams"
-    }
-   ],
-   "source_count": 1,
-   "type": "github",
-   "category": "tools",
-   "topic": "dev-tools",
-   "topic_name": "Инструменты разработки",
-   "domain": "github.com",
-   "score": 830,
-   "source_score": 830,
-   "found_at": "2026-12-16T17:39:54.621090+00:00",
-   "title_ru": "danieldaeschle/rusty-teams",
-   "summary_ru": "Быстрый встроенный чат-клиент Microsoft Teams.",
-   "description_ru": "Быстрый встроенный чат-клиент Microsoft Teams.",
-   "translation_status": "generated",
-   "why_it_matters_ru": "",
-   "use_cases_ru": [],
-   "caveats_ru": [],
-   "content_status": "ready",
-   "quality_score": 100,
-   "published_at": "2026-12-16T17:39:54.621090+00:00"
-  },
   {
    "url": "https://github.com/shanraisshan/claude-code-best-practice",
    "url_key": "github.com/shanraisshan/claude-code-best-practice",
@@ -65,9 +29,9 @@
    "topic": "ai-agents",
    "topic_name": "AI / агенты",
    "domain": "github.com",
-   "score": 899,
-   "source_score": 899,
-   "found_at": "2026-12-16T17:39:54.621090+00:00",
+   "score": 1270,
+   "source_score": 1270,
+   "found_at": "2026-12-17T13:53:03.775383+00:00",
    "title_ru": "shanraisshan/claude-code-best-practice",
    "summary_ru": "от вайб-кодирования до агентной инженерии — практика делает Клода идеальным",
    "description_ru": "от вайб-кодирования до агентной инженерии — практика делает Клода идеальным",
@@ -77,7 +41,7 @@
    "caveats_ru": [],
    "content_status": "ready",
    "quality_score": 100,
-   "published_at": "2026-12-16T17:39:54.621090+00:00"
+   "published_at": "2026-12-17T13:53:03.775383+00:00"
   },
   {
    "url": "https://github.com/BitterSecurity/Decepticon",
@@ -101,9 +65,9 @@
    "topic": "ai-agents",
    "topic_name": "AI / агенты",
    "domain": "github.com",
-   "score": 2615,
-   "source_score": 2615,
-   "found_at": "2026-12-16T17:39:54.621090+00:00",
+   "score": 1432,
+   "source_score": 1432,
+   "found_at": "2026-12-17T13:53:03.775383+00:00",
    "title_ru": "BitterSecurity/Decepticon",
    "summary_ru": "Автономный агент взлома для Red Team",
    "description_ru": "Автономный агент взлома для Red Team",
@@ -113,7 +77,7 @@
    "caveats_ru": [],
    "content_status": "ready",
    "quality_score": 100,
-   "published_at": "2026-12-16T17:39:54.621090+00:00"
+   "published_at": "2026-12-17T13:53:03.775383+00:00"
   },
   {
    "url": "https://github.com/horizon-rust/horizon",
@@ -512,6 +476,42 @@
    "published_at": "2026-12-15T02:58:28.395610+00:00"
   },
   {
+   "url": "https://github.com/danieldaeschle/rusty-teams",
+   "url_key": "github.com/danieldaeschle/rusty-teams",
+   "canonical_url": "https://github.com/danieldaeschle/rusty-teams",
+   "title": "danieldaeschle/rusty-teams",
+   "title_original": "danieldaeschle/rusty-teams",
+   "description": "A fast, native Microsoft Teams chat client.",
+   "image": "https://opengraph.githubassets.com/1/danieldaeschle/rusty-teams",
+   "media_kind": "image",
+   "source": "GitHub Trending",
+   "sources": [
+    {
+     "name": "GitHub Trending",
+     "url": "https://github.com/danieldaeschle/rusty-teams"
+    }
+   ],
+   "source_count": 1,
+   "type": "github",
+   "category": "tools",
+   "topic": "dev-tools",
+   "topic_name": "Инструменты разработки",
+   "domain": "github.com",
+   "score": 669,
+   "source_score": 669,
+   "found_at": "2026-12-17T13:53:03.775383+00:00",
+   "title_ru": "danieldaeschle/rusty-teams",
+   "summary_ru": "Быстрый встроенный чат-клиент Microsoft Teams.",
+   "description_ru": "Быстрый встроенный чат-клиент Microsoft Teams.",
+   "translation_status": "generated",
+   "why_it_matters_ru": "",
+   "use_cases_ru": [],
+   "caveats_ru": [],
+   "content_status": "ready",
+   "quality_score": 97,
+   "published_at": "2026-12-17T13:53:03.775383+00:00"
+  },
+  {
    "url": "https://danshapiro.com/blog/2026/12/search-smuggling",
    "url_key": "danshapiro.com/blog/2026/12/search-smuggling",
    "canonical_url": "https://danshapiro.com/blog/2026/12/search-smuggling",
@@ -656,42 +656,6 @@
    "published_at": "2026-12-15T02:58:28.395610+00:00"
   },
   {
-   "url": "https://github.com/Zaneris/passenger",
-   "url_key": "github.com/zaneris/passenger",
-   "canonical_url": "https://github.com/Zaneris/passenger",
-   "title": "Zaneris/passenger",
-   "title_original": "Zaneris/passenger",
-   "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
-   "image": "https://opengraph.githubassets.com/1/Zaneris/passenger",
-   "media_kind": "image",
-   "source": "GitHub Trending",
-   "sources": [
-    {
-     "name": "GitHub Trending",
-     "url": "https://github.com/Zaneris/passenger"
-    }
-   ],
-   "source_count": 1,
-   "type": "github",
-   "category": "vibecoding",
-   "topic": "ai-agents",
-   "topic_name": "AI / агенты",
-   "domain": "github.com",
-   "score": 521,
-   "source_score": 521,
-   "found_at": "2026-12-16T17:39:54.621090+00:00",
-   "title_ru": "Zaneris/passenger",
-   "summary_ru": "IDE с открытым исходным кодом для C# и .NET, созданная с помощью Avalonia, для Windows, macOS и Linux: редактор на базе Roslyn, собственный отладчик с горячей перезагрузкой, профилировщик ЦП и памяти, инструменты XAML для Avalonia и WPF, а также сервер MCP для агентов кодирования.",
-   "description_ru": "IDE с открытым исходным кодом для C# и .NET, созданная с помощью Avalonia, для Windows, macOS и Linux: редактор на базе Roslyn, собственный отладчик с горячей перезагрузкой, профилировщик ЦП и памяти, инструменты XAML для Avalonia и WPF, а ",
-   "translation_status": "generated",
-   "why_it_matters_ru": "",
-   "use_cases_ru": [],
-   "caveats_ru": [],
-   "content_status": "ready",
-   "quality_score": 93,
-   "published_at": "2026-12-16T17:39:54.621090+00:00"
-  },
-  {
    "url": "https://gemini.google/overview/agent",
    "url_key": "gemini.google/overview/agent",
    "canonical_url": "https://gemini.google/overview/agent",
@@ -726,6 +690,78 @@
    "content_status": "ready",
    "quality_score": 91,
    "published_at": "2026-12-15T02:58:28.395610+00:00"
+  },
+  {
+   "url": "https://github.com/gofiber/fiber",
+   "url_key": "github.com/gofiber/fiber",
+   "canonical_url": "https://github.com/gofiber/fiber",
+   "title": "gofiber/fiber",
+   "title_original": "gofiber/fiber",
+   "description": "⚡️ Express inspired web framework written in Go",
+   "image": "https://opengraph.githubassets.com/1/gofiber/fiber",
+   "media_kind": "image",
+   "source": "GitHub Trending",
+   "sources": [
+    {
+     "name": "GitHub Trending",
+     "url": "https://github.com/gofiber/fiber"
+    }
+   ],
+   "source_count": 1,
+   "type": "github",
+   "category": "vibecoding",
+   "topic": "dev-tools",
+   "topic_name": "Инструменты разработки",
+   "domain": "github.com",
+   "score": 388,
+   "source_score": 388,
+   "found_at": "2026-12-17T13:53:03.775383+00:00",
+   "title_ru": "gofiber/fiber",
+   "summary_ru": "⚡️ Веб-фреймворк, вдохновленный Express, написанный на Go.",
+   "description_ru": "⚡️ Веб-фреймворк, вдохновленный Express, написанный на Go.",
+   "translation_status": "generated",
+   "why_it_matters_ru": "",
+   "use_cases_ru": [],
+   "caveats_ru": [],
+   "content_status": "ready",
+   "quality_score": 90,
+   "published_at": "2026-12-17T13:53:03.775383+00:00"
+  },
+  {
+   "url": "https://github.com/Zaneris/passenger",
+   "url_key": "github.com/zaneris/passenger",
+   "canonical_url": "https://github.com/Zaneris/passenger",
+   "title": "Zaneris/passenger",
+   "title_original": "Zaneris/passenger",
+   "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+   "image": "https://opengraph.githubassets.com/1/Zaneris/passenger",
+   "media_kind": "image",
+   "source": "GitHub Trending",
+   "sources": [
+    {
+     "name": "GitHub Trending",
+     "url": "https://github.com/Zaneris/passenger"
+    }
+   ],
+   "source_count": 1,
+   "type": "github",
+   "category": "vibecoding",
+   "topic": "ai-agents",
+   "topic_name": "AI / агенты",
+   "domain": "github.com",
+   "score": 388,
+   "source_score": 388,
+   "found_at": "2026-12-17T13:53:03.775383+00:00",
+   "title_ru": "Zaneris/passenger",
+   "summary_ru": "IDE с открытым исходным кодом для C# и .NET, созданная с помощью Avalonia, для Windows, macOS и Linux: редактор на базе Roslyn, собственный отладчик с горячей перезагрузкой, профилировщик ЦП и памяти, инструменты XAML для Avalonia и WPF, а также сервер MCP для агентов кодирования.",
+   "description_ru": "IDE с открытым исходным кодом для C# и .NET, созданная с помощью Avalonia, для Windows, macOS и Linux: редактор на базе Roslyn, собственный отладчик с горячей перезагрузкой, профилировщик ЦП и памяти, инструменты XAML для Avalonia и WPF, а ",
+   "translation_status": "generated",
+   "why_it_matters_ru": "",
+   "use_cases_ru": [],
+   "caveats_ru": [],
+   "content_status": "ready",
+   "quality_score": 90,
+   "published_at": "2026-12-17T13:53:03.775383+00:00"
   },
   {
    "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
@@ -800,6 +836,78 @@
    "published_at": "2026-12-11T23:59:37.332248+00:00"
   },
   {
+   "url": "https://github.com/commaai/openpilot",
+   "url_key": "github.com/commaai/openpilot",
+   "canonical_url": "https://github.com/commaai/openpilot",
+   "title": "commaai/openpilot",
+   "title_original": "commaai/openpilot",
+   "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+   "image": "https://opengraph.githubassets.com/1/commaai/openpilot",
+   "media_kind": "image",
+   "source": "GitHub Trending",
+   "sources": [
+    {
+     "name": "GitHub Trending",
+     "url": "https://github.com/commaai/openpilot"
+    }
+   ],
+   "source_count": 1,
+   "type": "github",
+   "category": "automation",
+   "topic": "dev-tools",
+   "topic_name": "Инструменты разработки",
+   "domain": "github.com",
+   "score": 359,
+   "source_score": 359,
+   "found_at": "2026-12-17T13:53:03.775383+00:00",
+   "title_ru": "commaai/openpilot",
+   "summary_ru": "openpilot — операционная система для робототехники. В настоящее время компания модернизирует систему помощи водителю на более чем 300 поддерживаемых автомобилях.",
+   "description_ru": "openpilot — операционная система для робототехники. В настоящее время компания модернизирует систему помощи водителю на более чем 300 поддерживаемых автомобилях.",
+   "translation_status": "generated",
+   "why_it_matters_ru": "",
+   "use_cases_ru": [],
+   "caveats_ru": [],
+   "content_status": "ready",
+   "quality_score": 89,
+   "published_at": "2026-12-17T13:53:03.775383+00:00"
+  },
+  {
+   "url": "https://github.com/aquasecurity/trivy",
+   "url_key": "github.com/aquasecurity/trivy",
+   "canonical_url": "https://github.com/aquasecurity/trivy",
+   "title": "aquasecurity/trivy",
+   "title_original": "aquasecurity/trivy",
+   "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+   "image": "https://opengraph.githubassets.com/1/aquasecurity/trivy",
+   "media_kind": "image",
+   "source": "GitHub Trending",
+   "sources": [
+    {
+     "name": "GitHub Trending",
+     "url": "https://github.com/aquasecurity/trivy"
+    }
+   ],
+   "source_count": 1,
+   "type": "github",
+   "category": "devops",
+   "topic": "dev-tools",
+   "topic_name": "Инструменты разработки",
+   "domain": "github.com",
+   "score": 366,
+   "source_score": 366,
+   "found_at": "2026-12-17T13:53:03.775383+00:00",
+   "title_ru": "aquasecurity/trivy",
+   "summary_ru": "Находите уязвимости, неправильные конфигурации, секреты, SBOM в контейнерах, Kubernetes, репозиториях кода, облаках и т. д.",
+   "description_ru": "Находите уязвимости, неправильные конфигурации, секреты, SBOM в контейнерах, Kubernetes, репозиториях кода, облаках и т. д.",
+   "translation_status": "generated",
+   "why_it_matters_ru": "",
+   "use_cases_ru": [],
+   "caveats_ru": [],
+   "content_status": "ready",
+   "quality_score": 89,
+   "published_at": "2026-12-17T13:53:03.775383+00:00"
+  },
+  {
    "url": "https://go.dev/blog/llm-era",
    "url_key": "go.dev/blog/llm-era",
    "canonical_url": "https://go.dev/blog/llm-era",
@@ -834,42 +942,6 @@
    "content_status": "ready",
    "quality_score": 89,
    "published_at": "2026-12-16T02:42:25.069197+00:00"
-  },
-  {
-   "url": "https://github.com/unslothai/unsloth",
-   "url_key": "github.com/unslothai/unsloth",
-   "canonical_url": "https://github.com/unslothai/unsloth",
-   "title": "unslothai/unsloth",
-   "title_original": "unslothai/unsloth",
-   "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-   "image": "https://opengraph.githubassets.com/1/unslothai/unsloth",
-   "media_kind": "image",
-   "source": "GitHub Trending",
-   "sources": [
-    {
-     "name": "GitHub Trending",
-     "url": "https://github.com/unslothai/unsloth"
-    }
-   ],
-   "source_count": 1,
-   "type": "github",
-   "category": "vibecoding",
-   "topic": "ai-agents",
-   "topic_name": "AI / агенты",
-   "domain": "github.com",
-   "score": 344,
-   "source_score": 344,
-   "found_at": "2026-12-09T21:53:31.886002+00:00",
-   "title_ru": "unslothai/unsloth",
-   "summary_ru": "Локальный пользовательский интерфейс для запуска и обучения LLM и моделей распространения. Поддерживает GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX и другие.",
-   "description_ru": "Локальный пользовательский интерфейс для запуска и обучения LLM и моделей распространения. Поддерживает GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX и другие.",
-   "translation_status": "generated",
-   "why_it_matters_ru": "",
-   "use_cases_ru": [],
-   "caveats_ru": [],
-   "content_status": "ready",
-   "quality_score": 89,
-   "published_at": "2026-12-09T21:53:31.886002+00:00"
   },
   {
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
@@ -944,40 +1016,40 @@
    "published_at": "2026-12-12T22:49:36.411864+00:00"
   },
   {
-   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
-   "url_key": "discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
-   "canonical_url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
-   "title": "HashiCorp has identified unauthorized access to HCP Terraform",
-   "title_original": "HashiCorp has identified unauthorized access to HCP Terraform",
-   "description": "Bulletin ID: HCSEC-2026-64 Publication Date: December 7, 2026 Updated Date: December 9, 2026 December 9, 2026 (16:13 UTC) HashiCorp has identified unauthorized access within the HCP Terraform environment (previously known as Terraform Cloud, Terraform SaaS). An investigation is underway in accordance with our established incident response process and steps have been taken to contain the activity, ",
-   "image": "https://global.discourse-cdn.com/hashicorp/original/1X/154331ed085112b536f7a0c4c5355c17a57e53c1.png",
+   "url": "https://github.com/google-gemini/gemini-skills",
+   "url_key": "github.com/google-gemini/gemini-skills",
+   "canonical_url": "https://github.com/google-gemini/gemini-skills",
+   "title": "google-gemini/gemini-skills",
+   "title_original": "google-gemini/gemini-skills",
+   "description": "Skills for the Gemini API, SDK and model/agent interactions",
+   "image": "https://opengraph.githubassets.com/1/google-gemini/gemini-skills",
    "media_kind": "image",
-   "source": "Hacker News",
+   "source": "GitHub Trending",
    "sources": [
     {
-     "name": "Hacker News",
-     "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844"
+     "name": "GitHub Trending",
+     "url": "https://github.com/google-gemini/gemini-skills"
     }
    ],
    "source_count": 1,
-   "type": "site",
-   "category": "security",
-   "topic": "dev-tools",
-   "topic_name": "Инструменты разработки",
-   "domain": "discuss.hashicorp.com",
-   "score": 286,
-   "source_score": 286,
-   "found_at": "2026-12-09T21:53:31.886002+00:00",
-   "title_ru": "HashiCorp выявила несанкционированный доступ к HCP Terraform",
-   "summary_ru": "Идентификатор бюллетеня: HCSEC-2026-64 Дата публикации: 7 декабря 2026 г. Дата обновления: 9 декабря 2026 г. 9 декабря 2026 г. (16:13 UTC) HashiCorp обнаружила несанкционированный доступ в среду HCP Terraform (ранее известную как Terraform Cloud, Terraform SaaS). В соответствии с установленным нами процессом реагирования на инциденты проводится расследование, и приняты меры по сдерживанию этой деятельности.",
-   "description_ru": "Идентификатор бюллетеня: HCSEC-2026-64 Дата публикации: 7 декабря 2026 г. Дата обновления: 9 декабря 2026 г. 9 декабря 2026 г. (16:13 UTC) HashiCorp обнаружила несанкционированный доступ в среду HCP Terraform (ранее известную как Terraform ",
+   "type": "github",
+   "category": "vibecoding",
+   "topic": "ai-skills",
+   "topic_name": "AI-скиллы",
+   "domain": "github.com",
+   "score": 242,
+   "source_score": 242,
+   "found_at": "2026-12-17T13:53:03.775383+00:00",
+   "title_ru": "google-gemini/gemini-skills",
+   "summary_ru": "Навыки работы с Gemini API, SDK и взаимодействием модели и агента.",
+   "description_ru": "Навыки работы с Gemini API, SDK и взаимодействием модели и агента.",
    "translation_status": "generated",
    "why_it_matters_ru": "",
    "use_cases_ru": [],
    "caveats_ru": [],
    "content_status": "ready",
-   "quality_score": 87,
-   "published_at": "2026-12-09T21:53:31.886002+00:00"
+   "quality_score": 86,
+   "published_at": "2026-12-17T13:53:03.775383+00:00"
   },
   {
    "url": "https://sid.ai/research/llm-output-vs-human-text",
@@ -1194,78 +1266,6 @@
    "content_status": "ready",
    "quality_score": 85,
    "published_at": "2026-12-15T02:58:28.395610+00:00"
-  },
-  {
-   "url": "https://github.com/forcedotcom/sf-skills",
-   "url_key": "github.com/forcedotcom/sf-skills",
-   "canonical_url": "https://github.com/forcedotcom/sf-skills",
-   "title": "forcedotcom/sf-skills",
-   "title_original": "forcedotcom/sf-skills",
-   "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-   "image": "https://opengraph.githubassets.com/1/forcedotcom/sf-skills",
-   "media_kind": "image",
-   "source": "GitHub Trending",
-   "sources": [
-    {
-     "name": "GitHub Trending",
-     "url": "https://github.com/forcedotcom/sf-skills"
-    }
-   ],
-   "source_count": 1,
-   "type": "github",
-   "category": "ai-skills",
-   "topic": "ai-skills",
-   "topic_name": "AI-скиллы",
-   "domain": "github.com",
-   "score": 213,
-   "source_score": 213,
-   "found_at": "2026-12-11T23:59:37.332248+00:00",
-   "title_ru": "forcedotcom/sf-skills",
-   "summary_ru": "Специально подобранная коллекция навыков агентов Salesforce для создания приложений. Оптимизирован для Agentforce Vibes и совместим со всеми инструментами искусственного интеллекта.",
-   "description_ru": "Специально подобранная коллекция навыков агентов Salesforce для создания приложений. Оптимизирован для Agentforce Vibes и совместим со всеми инструментами искусственного интеллекта.",
-   "translation_status": "generated",
-   "why_it_matters_ru": "",
-   "use_cases_ru": [],
-   "caveats_ru": [],
-   "content_status": "ready",
-   "quality_score": 85,
-   "published_at": "2026-12-11T23:59:37.332248+00:00"
-  },
-  {
-   "url": "https://github.com/jamwithai/production-agentic-rag-course",
-   "url_key": "github.com/jamwithai/production-agentic-rag-course",
-   "canonical_url": "https://github.com/jamwithai/production-agentic-rag-course",
-   "title": "jamwithai/production-agentic-rag-course",
-   "title_original": "jamwithai/production-agentic-rag-course",
-   "description": "Contribute to jamwithai/production-agentic-rag-course development by creating an account on GitHub.",
-   "image": "https://opengraph.githubassets.com/1/jamwithai/production-agentic-rag-course",
-   "media_kind": "image",
-   "source": "GitHub Trending",
-   "sources": [
-    {
-     "name": "GitHub Trending",
-     "url": "https://github.com/jamwithai/production-agentic-rag-course"
-    }
-   ],
-   "source_count": 1,
-   "type": "github",
-   "category": "vibecoding",
-   "topic": "ai-agents",
-   "topic_name": "AI / агенты",
-   "domain": "github.com",
-   "score": 170,
-   "source_score": 170,
-   "found_at": "2026-12-16T17:39:54.621090+00:00",
-   "title_ru": "jamwithai/production-agentic-rag-course",
-   "summary_ru": "Внесите свой вклад в разработку jamwithai/production-agentic-rag-course, создав учетную запись на GitHub.",
-   "description_ru": "Внесите свой вклад в разработку jamwithai/production-agentic-rag-course, создав учетную запись на GitHub.",
-   "translation_status": "generated",
-   "why_it_matters_ru": "",
-   "use_cases_ru": [],
-   "caveats_ru": [],
-   "content_status": "ready",
-   "quality_score": 84,
-   "published_at": "2026-12-16T17:39:54.621090+00:00"
   }
  ]
 }
