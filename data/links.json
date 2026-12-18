@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T13:53:03+00:00",
+ "updated_at": "2026-12-18T13:29:24+00:00",
  "items": [
   {
    "url": "https://github.com/petergyang/no-ai-slop",
@@ -767,7 +767,7 @@
    "stars": 0,
    "enriched": false,
    "added_at": "2026-09-20T13:43:22.235Z",
-   "desc_tries": 87
+   "desc_tries": 88
   },
   {
    "url": "https://badvino-ctrl.github.io/IIOL/design/v77.html",
