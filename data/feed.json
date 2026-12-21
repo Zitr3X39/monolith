@@ -1,84 +1,12 @@
 {
  "version": 2,
- "updated_at": "2026-12-20T12:57:13.975354+00:00",
+ "updated_at": "2026-12-21T16:26:27.884955+00:00",
  "meta": {
-  "fresh": 21,
-  "rejected": 12,
+  "fresh": 0,
+  "rejected": 33,
   "ai": 0
  },
  "items": [
-  {
-   "url": "https://github.com/google/GNM",
-   "url_key": "github.com/google/gnm",
-   "canonical_url": "https://github.com/google/GNM",
-   "title": "google/GNM",
-   "title_original": "google/GNM",
-   "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-   "image": "https://opengraph.githubassets.com/1/google/GNM",
-   "media_kind": "image",
-   "source": "GitHub Trending",
-   "sources": [
-    {
-     "name": "GitHub Trending",
-     "url": "https://github.com/google/GNM"
-    }
-   ],
-   "source_count": 1,
-   "type": "github",
-   "category": "other",
-   "topic": "dev-tools",
-   "topic_name": "Инструменты разработки",
-   "domain": "github.com",
-   "score": 1241,
-   "source_score": 1241,
-   "found_at": "2026-12-20T12:57:13.975354+00:00",
-   "title_ru": "google/GNM",
-   "summary_ru": "Открытая экосистема параметрических моделей человека и стеков восприятия, начиная с GNM Head.",
-   "description_ru": "Открытая экосистема параметрических моделей человека и стеков восприятия, начиная с GNM Head.",
-   "translation_status": "generated",
-   "why_it_matters_ru": "",
-   "use_cases_ru": [],
-   "caveats_ru": [],
-   "content_status": "ready",
-   "quality_score": 100,
-   "published_at": "2026-12-20T12:57:13.975354+00:00"
-  },
-  {
-   "url": "https://github.com/Leonxlnx/cinetic",
-   "url_key": "github.com/leonxlnx/cinetic",
-   "canonical_url": "https://github.com/Leonxlnx/cinetic",
-   "title": "Leonxlnx/cinetic",
-   "title_original": "Leonxlnx/cinetic",
-   "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-   "image": "https://opengraph.githubassets.com/1/Leonxlnx/cinetic",
-   "media_kind": "image",
-   "source": "GitHub Trending",
-   "sources": [
-    {
-     "name": "GitHub Trending",
-     "url": "https://github.com/Leonxlnx/cinetic"
-    }
-   ],
-   "source_count": 1,
-   "type": "github",
-   "category": "vibecoding",
-   "topic": "ai-agents",
-   "topic_name": "AI / агенты",
-   "domain": "github.com",
-   "score": 1368,
-   "source_score": 1368,
-   "found_at": "2026-12-20T12:57:13.975354+00:00",
-   "title_ru": "Leonxlnx/cinetic",
-   "summary_ru": "Кинематографические запуски фильмов и анимационный дизайн на основе кода, снятого вашим агентом по кодированию.",
-   "description_ru": "Кинематографические запуски фильмов и анимационный дизайн на основе кода, снятого вашим агентом по кодированию.",
-   "translation_status": "generated",
-   "why_it_matters_ru": "",
-   "use_cases_ru": [],
-   "caveats_ru": [],
-   "content_status": "ready",
-   "quality_score": 100,
-   "published_at": "2026-12-20T12:57:13.975354+00:00"
-  },
   {
    "url": "https://github.com/shanraisshan/claude-code-best-practice",
    "url_key": "github.com/shanraisshan/claude-code-best-practice",
@@ -476,78 +404,6 @@
    "published_at": "2026-12-17T13:53:03.775383+00:00"
   },
   {
-   "url": "https://github.com/sickn33/agentic-awesome-skills",
-   "url_key": "github.com/sickn33/agentic-awesome-skills",
-   "canonical_url": "https://github.com/sickn33/agentic-awesome-skills",
-   "title": "sickn33/agentic-awesome-skills",
-   "title_original": "sickn33/agentic-awesome-skills",
-   "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-   "image": "https://opengraph.githubassets.com/1/sickn33/agentic-awesome-skills",
-   "media_kind": "image",
-   "source": "GitHub Trending",
-   "sources": [
-    {
-     "name": "GitHub Trending",
-     "url": "https://github.com/sickn33/agentic-awesome-skills"
-    }
-   ],
-   "source_count": 1,
-   "type": "github",
-   "category": "ai-skills",
-   "topic": "ai-skills",
-   "topic_name": "AI-скиллы",
-   "domain": "github.com",
-   "score": 613,
-   "source_score": 613,
-   "found_at": "2026-12-20T12:57:13.975354+00:00",
-   "title_ru": "sickn33/agentic-awesome-skills",
-   "summary_ru": "Более 3823 многократно используемых навыков агента ИИ для Claude Code, Codex, Cursor и Gemini CLI. AAS Core добавляет обнаружение локального каталога, выбор, принадлежащий агенту, и предварительный просмотр плана. CLI, MCP и плагины.",
-   "description_ru": "Более 3823 многократно используемых навыков агента ИИ для Claude Code, Codex, Cursor и Gemini CLI. AAS Core добавляет обнаружение локального каталога, выбор, принадлежащий агенту, и предварительный просмотр плана. CLI, MCP и плагины.",
-   "translation_status": "generated",
-   "why_it_matters_ru": "",
-   "use_cases_ru": [],
-   "caveats_ru": [],
-   "content_status": "ready",
-   "quality_score": 95,
-   "published_at": "2026-12-20T12:57:13.975354+00:00"
-  },
-  {
-   "url": "https://github.com/koala73/worldmonitor",
-   "url_key": "github.com/koala73/worldmonitor",
-   "canonical_url": "https://github.com/koala73/worldmonitor",
-   "title": "koala73/worldmonitor",
-   "title_original": "koala73/worldmonitor",
-   "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-   "image": "https://opengraph.githubassets.com/1/koala73/worldmonitor",
-   "media_kind": "image",
-   "source": "GitHub Trending",
-   "sources": [
-    {
-     "name": "GitHub Trending",
-     "url": "https://github.com/koala73/worldmonitor"
-    }
-   ],
-   "source_count": 1,
-   "type": "github",
-   "category": "vibecoding",
-   "topic": "ai-agents",
-   "topic_name": "AI / агенты",
-   "domain": "github.com",
-   "score": 606,
-   "source_score": 606,
-   "found_at": "2026-12-13T22:24:40.749183+00:00",
-   "title_ru": "koala73/worldmonitor",
-   "summary_ru": "Глобальная аналитическая панель с открытым исходным кодом в режиме реального времени, REST API и сервер MCP — актуальная геополитика, конфликты, узкие места доставки, рынки и страновые риски.",
-   "description_ru": "Глобальная аналитическая панель с открытым исходным кодом в режиме реального времени, REST API и сервер MCP — актуальная геополитика, конфликты, узкие места доставки, рынки и страновые риски.",
-   "translation_status": "generated",
-   "why_it_matters_ru": "",
-   "use_cases_ru": [],
-   "caveats_ru": [],
-   "content_status": "ready",
-   "quality_score": 95,
-   "published_at": "2026-12-13T22:24:40.749183+00:00"
-  },
-  {
    "url": "https://github.com/AlexsJones/llmfit",
    "url_key": "github.com/alexsjones/llmfit",
    "canonical_url": "https://github.com/AlexsJones/llmfit",
@@ -582,78 +438,6 @@
    "content_status": "ready",
    "quality_score": 94,
    "published_at": "2026-12-15T02:58:28.395610+00:00"
-  },
-  {
-   "url": "https://github.com/fastrepl/anarlog",
-   "url_key": "github.com/fastrepl/anarlog",
-   "canonical_url": "https://github.com/fastrepl/anarlog",
-   "title": "fastrepl/anarlog",
-   "title_original": "fastrepl/anarlog",
-   "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-   "image": "https://opengraph.githubassets.com/1/fastrepl/anarlog",
-   "media_kind": "image",
-   "source": "GitHub Trending",
-   "sources": [
-    {
-     "name": "GitHub Trending",
-     "url": "https://github.com/fastrepl/anarlog"
-    }
-   ],
-   "source_count": 1,
-   "type": "github",
-   "category": "vibecoding",
-   "topic": "ai-agents",
-   "topic_name": "AI / агенты",
-   "domain": "github.com",
-   "score": 532,
-   "source_score": 532,
-   "found_at": "2026-12-20T12:57:13.975354+00:00",
-   "title_ru": "fastrepl/anarlog",
-   "summary_ru": "Локальный блокнот с открытым исходным кодом и искусственным интеллектом для частных встреч. Локальный SQLite, BYOK и нативная альтернатива Granola на Rust/GPUI без ботов.",
-   "description_ru": "Локальный блокнот с открытым исходным кодом и искусственным интеллектом для частных встреч. Локальный SQLite, BYOK и нативная альтернатива Granola на Rust/GPUI без ботов.",
-   "translation_status": "generated",
-   "why_it_matters_ru": "",
-   "use_cases_ru": [],
-   "caveats_ru": [],
-   "content_status": "ready",
-   "quality_score": 93,
-   "published_at": "2026-12-20T12:57:13.975354+00:00"
-  },
-  {
-   "url": "https://github.com/openhackai/OpenHack",
-   "url_key": "github.com/openhackai/openhack",
-   "canonical_url": "https://github.com/openhackai/OpenHack",
-   "title": "openhackai/OpenHack",
-   "title_original": "openhackai/OpenHack",
-   "description": "The #1 Open Source Pentest Harness",
-   "image": "https://opengraph.githubassets.com/1/openhackai/OpenHack",
-   "media_kind": "image",
-   "source": "GitHub Trending",
-   "sources": [
-    {
-     "name": "GitHub Trending",
-     "url": "https://github.com/openhackai/OpenHack"
-    }
-   ],
-   "source_count": 1,
-   "type": "github",
-   "category": "security",
-   "topic": "dev-tools",
-   "topic_name": "Инструменты разработки",
-   "domain": "github.com",
-   "score": 512,
-   "source_score": 512,
-   "found_at": "2026-12-20T12:57:13.975354+00:00",
-   "title_ru": "openhackai/OpenHack",
-   "summary_ru": "Инструмент №1 для пентестов с открытым исходным кодом",
-   "description_ru": "Инструмент №1 для пентестов с открытым исходным кодом",
-   "translation_status": "generated",
-   "why_it_matters_ru": "",
-   "use_cases_ru": [],
-   "caveats_ru": [],
-   "content_status": "ready",
-   "quality_score": 93,
-   "published_at": "2026-12-20T12:57:13.975354+00:00"
   },
   {
    "url": "https://gemini.google/overview/agent",
@@ -872,42 +656,6 @@
    "published_at": "2026-12-16T02:42:25.069197+00:00"
   },
   {
-   "url": "https://github.com/HiveForensics-AI/knolo-core",
-   "url_key": "github.com/hiveforensics-ai/knolo-core",
-   "canonical_url": "https://github.com/HiveForensics-AI/knolo-core",
-   "title": "HiveForensics-AI/knolo-core",
-   "title_original": "HiveForensics-AI/knolo-core",
-   "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-   "image": "https://opengraph.githubassets.com/1/HiveForensics-AI/knolo-core",
-   "media_kind": "image",
-   "source": "GitHub Trending",
-   "sources": [
-    {
-     "name": "GitHub Trending",
-     "url": "https://github.com/HiveForensics-AI/knolo-core"
-    }
-   ],
-   "source_count": 1,
-   "type": "github",
-   "category": "vibecoding",
-   "topic": "ai-agents",
-   "topic_name": "AI / агенты",
-   "domain": "github.com",
-   "score": 326,
-   "source_score": 326,
-   "found_at": "2026-12-20T12:57:13.975354+00:00",
-   "title_ru": "HiveForensics-AI/knolo-core",
-   "summary_ru": "Агенты ИИ с открытой инфраструктурой используют их для обмена знаниями друг с другом. Упакуйте знания в портативный, проверяемый образ знаний, закрепите его путем дайджеста, смонтируйте локально через MCP и докажите, что было использовано. Локальный, детерминированный, векторная база данных не требуется.",
-   "description_ru": "Агенты ИИ с открытой инфраструктурой используют их для обмена знаниями друг с другом. Упакуйте знания в портативный, проверяемый образ знаний, закрепите его путем дайджеста, смонтируйте локально через MCP и докажите, что было использовано. ",
-   "translation_status": "generated",
-   "why_it_matters_ru": "",
-   "use_cases_ru": [],
-   "caveats_ru": [],
-   "content_status": "ready",
-   "quality_score": 88,
-   "published_at": "2026-12-20T12:57:13.975354+00:00"
-  },
-  {
    "url": "https://github.com/aquasecurity/trivy",
    "url_key": "github.com/aquasecurity/trivy",
    "canonical_url": "https://github.com/aquasecurity/trivy",
@@ -1016,42 +764,6 @@
    "published_at": "2026-12-20T12:57:13.975354+00:00"
   },
   {
-   "url": "https://sid.ai/research/llm-output-vs-human-text",
-   "url_key": "sid.ai/research/llm-output-vs-human-text",
-   "canonical_url": "https://sid.ai/research/llm-output-vs-human-text",
-   "title": "AI is writing the equivalent of the public internet every 15 days",
-   "title_original": "AI is writing the equivalent of the public internet every 15 days",
-   "description": "We estimate that LLMs generated an indexed public web’s worth of output tokens every 15 days in 2026, and about 1.7x as many output tokens this year as humans have written across all digital sources. This paper explains the methodology.",
-   "image": "https://www.sid.ai/share.png",
-   "media_kind": "image",
-   "source": "Hacker News",
-   "sources": [
-    {
-     "name": "Hacker News",
-     "url": "https://sid.ai/research/llm-output-vs-human-text"
-    }
-   ],
-   "source_count": 1,
-   "type": "site",
-   "category": "vibecoding",
-   "topic": "ai-agents",
-   "topic_name": "AI / агенты",
-   "domain": "sid.ai",
-   "score": 241,
-   "source_score": 241,
-   "found_at": "2026-12-13T22:24:40.749183+00:00",
-   "title_ru": "ИИ пишет эквивалент общедоступного Интернета каждые 15 дней",
-   "summary_ru": "По нашим оценкам, LLM генерировали количество проиндексированных токенов вывода в публичной сети каждые 15 дней в 2026 году, а в этом году примерно в 1,7 раза больше токенов вывода, чем люди написали во всех цифровых источниках. В этой статье объясняется методология.",
-   "description_ru": "По нашим оценкам, LLM генерировали количество проиндексированных токенов вывода в публичной сети каждые 15 дней в 2026 году, а в этом году примерно в 1,7 раза больше токенов вывода, чем люди написали во всех цифровых источниках. В этой стат",
-   "translation_status": "generated",
-   "why_it_matters_ru": "",
-   "use_cases_ru": [],
-   "caveats_ru": [],
-   "content_status": "ready",
-   "quality_score": 86,
-   "published_at": "2026-12-13T22:24:40.749183+00:00"
-  },
-  {
    "url": "https://github.com/SnailSploit/Claude-Red",
    "url_key": "github.com/snailsploit/claude-red",
    "canonical_url": "https://github.com/SnailSploit/Claude-Red",
@@ -1085,42 +797,6 @@
    "caveats_ru": [],
    "content_status": "ready",
    "quality_score": 85,
-   "published_at": "2026-12-20T12:57:13.975354+00:00"
-  },
-  {
-   "url": "https://github.com/1jehuang/jcode",
-   "url_key": "github.com/1jehuang/jcode",
-   "canonical_url": "https://github.com/1jehuang/jcode",
-   "title": "1jehuang/jcode",
-   "title_original": "1jehuang/jcode",
-   "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-   "image": "https://opengraph.githubassets.com/1/1jehuang/jcode",
-   "media_kind": "image",
-   "source": "GitHub Trending",
-   "sources": [
-    {
-     "name": "GitHub Trending",
-     "url": "https://github.com/1jehuang/jcode"
-    }
-   ],
-   "source_count": 1,
-   "type": "github",
-   "category": "vibecoding",
-   "topic": "ai-agents",
-   "topic_name": "AI / агенты",
-   "domain": "github.com",
-   "score": 180,
-   "source_score": 180,
-   "found_at": "2026-12-20T12:57:13.975354+00:00",
-   "title_ru": "1jehuang/jcode",
-   "summary_ru": "Высокопроизводительный набор агентов кодирования, написанный на Rust и предназначенный для тяжелых рабочих процессов многоагентной разработки.",
-   "description_ru": "Высокопроизводительный набор агентов кодирования, написанный на Rust и предназначенный для тяжелых рабочих процессов многоагентной разработки.",
-   "translation_status": "generated",
-   "why_it_matters_ru": "",
-   "use_cases_ru": [],
-   "caveats_ru": [],
-   "content_status": "ready",
-   "quality_score": 84,
    "published_at": "2026-12-20T12:57:13.975354+00:00"
   },
   {
