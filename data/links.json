@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-25T14:24:04+00:00",
+ "updated_at": "2026-12-25T19:05:41.912141+00:00",
  "items": [
   {
    "url": "https://github.com/petergyang/no-ai-slop",
@@ -2412,6 +2412,22 @@
    "stars": 1413,
    "enriched": true,
    "added_at": "2026-08-06T09:23:05.321Z"
+  },
+  {
+   "url": "https://github.com/waw666waw666/RegisterHub",
+   "url_key": "github.com/waw666waw666/registerhub",
+   "title": "github.com",
+   "description": "Кидаешь ему линк на новый сайт, встроенный AI сам его прощупает, напишет парсер/адаптер и начнет штамповать акки. внутри уже есть свои пулы под почты и прокси, локальный солвер слайдер-капчи, коннект к антидетектам, и вс",
+   "note": "",
+   "domain": "github.com",
+   "category": "vibecoding",
+   "type": "github",
+   "source": "Telegram-бот",
+   "tags": [],
+   "favorite": false,
+   "stars": 0,
+   "enriched": false,
+   "added_at": "2026-12-25T19:05:41.911990+00:00"
   }
  ]
 }
