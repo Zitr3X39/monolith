@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-25T19:05:41.912141+00:00",
+ "updated_at": "2026-12-26T13:53:05+00:00",
  "items": [
+  {
+   "url": "https://github.com/waw666waw666/RegisterHub",
+   "url_key": "github.com/waw666waw666/registerhub",
+   "title": "github.com",
+   "description": "Кидаешь ему линк на новый сайт, встроенный AI сам его прощупает, напишет парсер/адаптер и начнет штамповать акки. внутри уже есть свои пулы под почты и прокси, локальный солвер слайдер-капчи, коннект к антидетектам, и вс",
+   "note": "",
+   "domain": "github.com",
+   "category": "vibecoding",
+   "type": "github",
+   "source": "Telegram-бот",
+   "tags": [],
+   "favorite": false,
+   "stars": 0,
+   "enriched": false,
+   "added_at": "2026-12-25T19:05:41.911990+00:00"
+  },
   {
    "url": "https://github.com/petergyang/no-ai-slop",
    "url_key": "github.com/petergyang/no-ai-slop",
@@ -767,7 +783,7 @@
    "stars": 0,
    "enriched": false,
    "added_at": "2026-09-20T13:43:22.235Z",
-   "desc_tries": 95
+   "desc_tries": 96
   },
   {
    "url": "https://badvino-ctrl.github.io/IIOL/design/v77.html",
@@ -2412,22 +2428,6 @@
    "stars": 1413,
    "enriched": true,
    "added_at": "2026-08-06T09:23:05.321Z"
-  },
-  {
-   "url": "https://github.com/waw666waw666/RegisterHub",
-   "url_key": "github.com/waw666waw666/registerhub",
-   "title": "github.com",
-   "description": "Кидаешь ему линк на новый сайт, встроенный AI сам его прощупает, напишет парсер/адаптер и начнет штамповать акки. внутри уже есть свои пулы под почты и прокси, локальный солвер слайдер-капчи, коннект к антидетектам, и вс",
-   "note": "",
-   "domain": "github.com",
-   "category": "vibecoding",
-   "type": "github",
-   "source": "Telegram-бот",
-   "tags": [],
-   "favorite": false,
-   "stars": 0,
-   "enriched": false,
-   "added_at": "2026-12-25T19:05:41.911990+00:00"
   }
  ]
 }
